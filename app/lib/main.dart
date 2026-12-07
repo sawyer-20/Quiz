@@ -1,14 +1,42 @@
 import 'dart:async';
+import 'package:firebase_core/firebase_core.dart';
 import 'package:material_ui/material_ui.dart';
 import 'dados.dart';
+import 'duelo.dart';
+import 'ecras_duelo.dart';
+import 'firebase_config.dart';
 import 'marca.dart';
+import 'servico_firestore.dart';
 import 'tema.dart';
 import 'textos.dart';
+import 'textos_duelo.dart';
 
-void main() => runApp(const QuizluxApp());
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const QuizluxApp());
+}
+
+/// Liga ao Firebase e entra com a conta anónima. null se não houver configuração ou rede.
+Future<ServicoJogo?> ligarFirebase() async {
+  final opcoes = opcoesFirebase;
+  if (opcoes == null) return null;
+  try {
+    if (Firebase.apps.isEmpty) await Firebase.initializeApp(options: opcoes);
+    final s = ServicoFirestore();
+    await s.entrar().timeout(const Duration(seconds: 10));
+    unawaited(s.registarDia());
+    return s;
+  } catch (e) {
+    debugPrint('QUIZLUX: sem ligação ao Firebase: $e');
+    return null;
+  }
+}
 
 class QuizluxApp extends StatefulWidget {
-  const QuizluxApp({super.key});
+  const QuizluxApp({super.key, this.ligar = ligarFirebase});
+
+  /// Como obter o servidor (os testes passam um serviço em memória).
+  final Future<ServicoJogo?> Function() ligar;
   @override
   State<QuizluxApp> createState() => _QuizluxAppState();
 }
@@ -16,9 +44,29 @@ class QuizluxApp extends StatefulWidget {
 class _QuizluxAppState extends State<QuizluxApp> {
   String _lingua = 'pt-PT';
   late final Future<Banco> _banco = Banco.carregar();
+  ServicoJogo? _servico;
+  Future<ServicoJogo?>? _aLigar;
 
   @override
-  Widget build(BuildContext context) => MaterialApp(
+  void initState() {
+    super.initState();
+    _obter();
+  }
+
+  Future<ServicoJogo?> _obter() {
+    if (_servico != null) return Future.value(_servico);
+    return _aLigar ??= widget.ligar().then((s) {
+      _aLigar = null;
+      if (mounted && s != null) setState(() => _servico = s);
+      return s;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => Ligacao(
+      servico: _servico,
+      obter: _obter,
+      child: MaterialApp(
         title: 'QUIZLUX',
         debugShowCheckedModeBanner: false,
         theme: temaQuizlux(),
@@ -41,7 +89,7 @@ class _QuizluxAppState extends State<QuizluxApp> {
             },
           ),
         ),
-      );
+      ));
 }
 
 /// Board «1. Splash»: marca, nome e a linha «THE GAME OF KNOWLEDGE» em Cormorant.
@@ -117,7 +165,32 @@ class EcraInicio extends StatelessWidget {
                 onSelectionChanged: (s) => aoMudarLingua(s.first),
               ),
             ]),
-            const SizedBox(height: 22),
+            const SizedBox(height: 18),
+            _CartaoTopico(
+              key: const Key('cartao_duelos'),
+              titulo: t.duelos,
+              subtitulo: t.duelosSub,
+              visual: const VisualTema(Icons.sports_kabaddi_rounded, Cores.douradoClaro),
+              destaque: true,
+              aoToque: () async {
+                final s = await servicoComAlcunha(context, lingua);
+                if (s == null || !context.mounted) return;
+                await Navigator.of(context).push(MaterialPageRoute(builder: (_) => EcraDuelos(servico: s, banco: banco, lingua: lingua)));
+              },
+            ),
+            _CartaoTopico(
+              key: const Key('cartao_daily'),
+              titulo: t.daily,
+              subtitulo: t.dailySub,
+              visual: const VisualTema(Icons.today_rounded, Cores.azul),
+              destaque: true,
+              aoToque: () async {
+                final s = await servicoComAlcunha(context, lingua);
+                if (s == null || !context.mounted) return;
+                await jogarDaily(context, servico: s, banco: banco, lingua: lingua);
+              },
+            ),
+            const SizedBox(height: 12),
             Text(t.escolhaTopico, style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w800, height: 1.2)),
             const SizedBox(height: 14),
             _CartaoTopico(
@@ -150,7 +223,7 @@ class EcraInicio extends StatelessWidget {
 }
 
 class _CartaoTopico extends StatelessWidget {
-  const _CartaoTopico({required this.titulo, required this.subtitulo, required this.visual, required this.aoToque, this.destaque = false});
+  const _CartaoTopico({super.key, required this.titulo, required this.subtitulo, required this.visual, required this.aoToque, this.destaque = false});
   final String titulo;
   final VisualTema visual;
   final String subtitulo;
@@ -208,17 +281,22 @@ class Resposta {
 
 /// Boards «5. Gameplay» e «6. Answer states».
 class EcraJogo extends StatefulWidget {
-  const EcraJogo({super.key, required this.perguntas, required this.lingua, required this.banco, required this.topico});
+  const EcraJogo({super.key, required this.perguntas, required this.lingua, required this.banco, required this.topico, this.modo});
   final List<Pergunta> perguntas;
   final String lingua;
   final Banco banco;
   final String? topico;
+
+  /// Duelo ou Daily 10: as respostas vão para o servidor, uma a uma (null = jogo a solo).
+  final ModoTurno? modo;
   @override
   State<EcraJogo> createState() => _EcraJogoState();
 }
 
 class _EcraJogoState extends State<EcraJogo> {
-  int _i = 0;
+  late int _i = widget.modo?.inicio ?? 0;
+  final _cronometro = Stopwatch();
+  late final List<RespostaTurno> _turno = [...?widget.modo?.anteriores];
   int _restante = segundosPorPergunta;
   int? _escolhida;
   bool _respondida = false;
@@ -233,6 +311,15 @@ class _EcraJogoState extends State<EcraJogo> {
   @override
   void initState() {
     super.initState();
+    final m = widget.modo;
+    if (m != null) {
+      // Respostas já dadas antes de a app fechar: contam para a pontuação mostrada.
+      for (var k = 0; k < m.anteriores.length; k++) {
+        final r = m.anteriores[k];
+        final certa = r.r == widget.perguntas[k].certa;
+        _respostas.add(Resposta(r.esgotada ? null : r.r, certa, pontosResposta(certa, r.ms), r.ms ~/ 1000));
+      }
+    }
     _iniciarTempo();
   }
 
@@ -246,6 +333,11 @@ class _EcraJogoState extends State<EcraJogo> {
   void _iniciarTempo() {
     _timer?.cancel();
     _restante = segundosPorPergunta;
+    _cronometro
+      ..reset()
+      ..start();
+    final m = widget.modo;
+    if (m != null) m.enviar(() => m.servico.abrirPergunta(m.chave, _i));
     _timer = Timer.periodic(const Duration(seconds: 1), (_) {
       if (_respondida) return;
       setState(() => _restante--);
@@ -256,8 +348,19 @@ class _EcraJogoState extends State<EcraJogo> {
   void _responder(int? escolha) {
     if (_respondida) return;
     final certa = escolha != null && escolha == _p.certa;
-    // 100 pontos por resposta certa, mais até 100 de bónus pela rapidez.
-    final pontos = certa ? 100 + (_restante * 100 ~/ segundosPorPergunta) : 0;
+    _cronometro.stop();
+    final ms = escolha == null ? msPorPergunta : _cronometro.elapsedMilliseconds.clamp(0, msPorPergunta);
+    final m = widget.modo;
+    // 100 pontos por resposta certa, mais até 100 de bónus pela rapidez. No duelo, ao milissegundo,
+    // como o adversário calcula a partir das respostas guardadas.
+    final pontos = m != null ? pontosResposta(certa, ms) : (certa ? 100 + (_restante * 100 ~/ segundosPorPergunta) : 0);
+    if (m != null) {
+      final r = escolha == null ? const RespostaTurno.esgotada() : RespostaTurno(escolha, ms);
+      final anteriores = List<RespostaTurno>.of(_turno);
+      final i = _i;
+      _turno.add(r);
+      m.enviar(() => m.servico.responder(m.chave, i, r, anteriores: anteriores));
+    }
     _timer?.cancel();
     setState(() {
       _respondida = true;
@@ -274,6 +377,11 @@ class _EcraJogoState extends State<EcraJogo> {
 
   void _seguinte() {
     if (_i + 1 >= widget.perguntas.length) {
+      final m = widget.modo;
+      if (m != null) {
+        m.aoTerminar(context, List.unmodifiable(_turno));
+        return;
+      }
       Navigator.of(context).pushReplacement(MaterialPageRoute(
         builder: (_) => EcraResultado(
             perguntas: widget.perguntas, respostas: _respostas, lingua: widget.lingua, banco: widget.banco, topico: widget.topico),
@@ -289,6 +397,15 @@ class _EcraJogoState extends State<EcraJogo> {
     _iniciarTempo();
   }
 
+  Future<void> _sair() async {
+    if (widget.modo != null && !(_respondida && _i + 1 >= widget.perguntas.length)) {
+      final sair = await confirmarSaida(context, widget.lingua);
+      if (!sair || !mounted) return;
+    }
+    if (!mounted) return;
+    Navigator.of(context).popUntil((r) => r.isFirst);
+  }
+
   @override
   Widget build(BuildContext context) {
     final l = widget.lingua;
@@ -302,16 +419,18 @@ class _EcraJogoState extends State<EcraJogo> {
             Row(children: [
               IconButton(
                 tooltip: t.inicio,
-                onPressed: () => Navigator.of(context).popUntil((r) => r.isFirst),
+                onPressed: _sair,
                 icon: const Icon(Icons.arrow_back_rounded, color: Cores.textoSuave),
               ),
               Expanded(
-                child: Text(t.topico(_p.topico).toUpperCase(),
+                child: Text(widget.modo?.titulo ?? t.topico(_p.topico).toUpperCase(),
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(fontSize: 11, letterSpacing: 1.5, color: Cores.douradoClaro, fontWeight: FontWeight.w700)),
               ),
-              PlacaPontos(pontos: _pontos, rotulo: t.pontos),
+              BotaoDenuncia(pergunta: _p, lingua: l),
+              if (widget.modo?.cabecalho == null) PlacaPontos(pontos: _pontos, rotulo: t.pontos),
             ]),
+            if (widget.modo?.cabecalho != null) widget.modo!.cabecalho!(_pontos, _respostas.length),
             const SizedBox(height: 6),
             Center(child: AnelTempo(restante: _restante, total: segundosPorPergunta)),
             const SizedBox(height: 12),
@@ -351,6 +470,7 @@ class _EcraJogoState extends State<EcraJogo> {
                             padding: const EdgeInsets.only(bottom: 6),
                             child: Text(t.tempoEsgotado, style: const TextStyle(color: Cores.errado, fontWeight: FontWeight.w800, fontSize: 13)),
                           ),
+                        if (widget.modo?.fantasma != null) LinhaFantasma(info: widget.modo!.fantasma!(_i), pergunta: _p, lingua: l),
                         if (_p.explicacao(l).isNotEmpty) Text(_p.explicacao(l), style: const TextStyle(fontSize: 13, height: 1.4)),
                         Align(
                           alignment: Alignment.centerRight,
@@ -622,7 +742,7 @@ class EcraResultado extends StatelessWidget {
             Text(t.revisao.toUpperCase(), style: const TextStyle(fontSize: 11, letterSpacing: 1.5, color: Cores.textoSuave, fontWeight: FontWeight.w700)),
             const SizedBox(height: 8),
             for (var k = 0; k < perguntas.length; k++)
-              _LinhaRevisao(pergunta: perguntas[k], certa: respostas[k].certa, lingua: lingua),
+              LinhaRevisao(pergunta: perguntas[k], certa: respostas[k].certa, lingua: lingua),
             const SizedBox(height: 14),
             FilledButton(
               onPressed: () => Navigator.of(context).pushReplacement(MaterialPageRoute(
@@ -643,8 +763,8 @@ class EcraResultado extends StatelessWidget {
 }
 
 /// Linha da revisão: tocar abre o ecrã «Porquê» dessa pergunta.
-class _LinhaRevisao extends StatelessWidget {
-  const _LinhaRevisao({required this.pergunta, required this.certa, required this.lingua});
+class LinhaRevisao extends StatelessWidget {
+  const LinhaRevisao({super.key, required this.pergunta, required this.certa, required this.lingua});
   final Pergunta pergunta;
   final bool certa;
   final String lingua;

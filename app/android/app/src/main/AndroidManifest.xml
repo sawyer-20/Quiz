@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Duelos e Daily 10 (Firebase). Os manifestos de debug já a têm; a versão release precisa dela aqui. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="quizlux"
         android:name="${applicationName}"

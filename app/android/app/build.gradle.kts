@@ -29,11 +29,26 @@ android {
         versionName = flutter.versionName
     }
 
+    // Assinatura estável do teste fechado: o CI recebe a chave pelos segredos do GitHub
+    // (QUIZLUX_KEYSTORE_B64 descodificado para app/quizlux.jks e QUIZLUX_KEYSTORE_PASSWORD).
+    // Sem eles, assina com a chave de debug, que muda em cada execução do CI: o APK novo
+    // não instala por cima do anterior e a conta anónima perde-se ao desinstalar.
+    val chave = file("quizlux.jks")
+    val senha = System.getenv("QUIZLUX_KEYSTORE_PASSWORD")
+    signingConfigs {
+        if (chave.exists() && !senha.isNullOrEmpty()) {
+            create("quizlux") {
+                storeFile = chave
+                storePassword = senha
+                keyAlias = "quizlux"
+                keyPassword = senha
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("quizlux") ?: signingConfigs.getByName("debug")
         }
     }
 }

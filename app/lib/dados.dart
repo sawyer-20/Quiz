@@ -3,8 +3,11 @@ import 'dart:math';
 import 'package:flutter/services.dart' show rootBundle;
 
 class Pergunta {
-  Pergunta(this.id, this.topico, this.dificuldade, this.certa, this._texto, [this.fontes = const []]);
+  Pergunta(this.id, this.topico, this.dificuldade, this.certa, this._texto, [this.fontes = const [], this.daily = false]);
   final List<String> fontes;
+
+  /// Pode entrar no Daily 10 (só as verificadas pelo motor, sem pendentes).
+  final bool daily;
   final String id;
   final String topico;
   final int dificuldade;
@@ -48,7 +51,8 @@ class Banco {
       lista.addAll((jsonDecode(bruto) as List).map((e) {
         final m = e as Map<String, dynamic>;
         return Pergunta(m['id'] as String, m['topic'] as String, m['difficulty'] as int, m['correct'] as int,
-            Map<String, dynamic>.from(m['text'] as Map), List<String>.from((m['sources'] ?? const []) as List));
+            Map<String, dynamic>.from(m['text'] as Map), List<String>.from((m['sources'] ?? const []) as List),
+            m['daily'] == true && m['pendente'] != true && m['importada'] != true);
       }));
     }
     return Banco(lista);

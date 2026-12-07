@@ -1,0 +1,178 @@
+rules_version = '2';
+
+// Regras do QUIZLUX (plano Spark, sem Cloud Functions).
+// O servidor não corrige as perguntas: guarda só as respostas (opção e tempo), uma de cada vez e
+// uma só vez, e as apps calculam a pontuação a partir delas. Estas regras travam a batota óbvia:
+// escrever a pontuação, responder duas vezes, voltar atrás, declarar um tempo mais rápido do que o
+// que o servidor viu, jogar o Daily 10 mais de uma vez por dia com a mesma conta.
+// Testes: firebase/teste/regras.test.mjs (emulador do Firestore).
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function autenticado() { return request.auth != null; }
+    function eu() { return request.auth.uid; }
+    function alcunhaOk(a) {
+      return a is string && a.matches('^[\\p{L}\\p{N}][\\p{L}\\p{N} ._\\-]{0,14}[\\p{L}\\p{N}.]$');
+    }
+    function hoje() {
+      return request.time.year() * 10000 + request.time.month() * 100 + request.time.day();
+    }
+    // Quem pode ler as denúncias e a atividade (métricas do teste): uids em config/admins.
+    function admin() {
+      return autenticado() && exists(/databases/$(database)/documents/config/admins)
+        && eu() in get(/databases/$(database)/documents/config/admins).data.uids;
+    }
+
+    // ---------------------------------------------------------------- jogadores
+    match /jogadores/{uid} {
+      allow read: if autenticado();
+      allow create: if eu() == uid
+        && request.resource.data.keys().hasOnly(['alcunha', 'xp', 'xpEm', 'criadoEm'])
+        && alcunhaOk(request.resource.data.alcunha)
+        && request.resource.data.xp == 0
+        && request.resource.data.xpEm == request.time
+        && request.resource.data.criadoEm == request.time;
+      allow update: if eu() == uid && (mudaAlcunha() || somaXp());
+    }
+
+    function mudaAlcunha() {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['alcunha'])
+        && alcunhaOk(request.resource.data.alcunha);
+    }
+    // XP: só sobe, no máximo 2000 de cada vez e com pelo menos 10 s entre somas.
+    function somaXp() {
+      let antes = resource.data;
+      let depois = request.resource.data;
+      return depois.diff(antes).affectedKeys().hasOnly(['xp', 'xpEm'])
+        && depois.xp is int && depois.xp > antes.xp && depois.xp - antes.xp <= 2000
+        && depois.xpEm == request.time
+        && request.time > antes.xpEm + duration.value(10, 's');
+    }
+
+    // ---------------------------------------------------------------- duelos
+    match /duelos/{id} {
+      // Quem tem o código pode abrir o duelo para entrar; a lista só mostra os duelos de cada um.
+      allow get: if autenticado();
+      allow list: if autenticado() && eu() in resource.data.participantes;
+      allow create: if id.matches('^[A-HJKMNP-Z2-9]{6}$') && duelBase() && (dueloNovo() || desforra());
+      allow update: if entrar();
+
+      match /turnos/{uid} {
+        allow read: if autenticado()
+          && eu() in get(/databases/$(database)/documents/duelos/$(id)).data.participantes;
+        allow create: if eu() == uid
+          && eu() in get(/databases/$(database)/documents/duelos/$(id)).data.participantes
+          && turnoInicial();
+        allow update: if eu() == uid && passo();
+      }
+    }
+
+    function duelBase() {
+      let d = request.resource.data;
+      return autenticado()
+        && d.keys().hasOnly(['criador', 'convidado', 'participantes', 'perguntas', 'topico', 'alcunhas', 'desforraDe', 'criadoEm'])
+        && d.criador == eu()
+        && d.perguntas is list && d.perguntas.size() == 10
+        && (d.topico == null || (d.topico is string && d.topico.size() <= 40))
+        && d.criadoEm == request.time
+        && d.alcunhas is map && alcunhaOk(d.alcunhas[eu()]);
+    }
+    function dueloNovo() {
+      let d = request.resource.data;
+      return d.convidado == null && d.desforraDe == null
+        && d.participantes == [eu()]
+        && d.alcunhas.keys().hasOnly([eu()]);
+    }
+    // Desforra: o novo duelo já leva o adversário do duelo anterior.
+    function desforra() {
+      let d = request.resource.data;
+      let antes = get(/databases/$(database)/documents/duelos/$(d.desforraDe)).data;
+      return d.desforraDe is string
+        && eu() in antes.participantes
+        && d.convidado in antes.participantes && d.convidado != eu()
+        && d.participantes == [eu(), d.convidado]
+        && d.alcunhas.keys().hasOnly([eu(), d.convidado]);
+    }
+    // Entrar num duelo pelo código: só se ainda não tiver adversário.
+    function entrar() {
+      let antes = resource.data;
+      let d = request.resource.data;
+      return autenticado() && antes.convidado == null && antes.criador != eu()
+        && d.diff(antes).affectedKeys().hasOnly(['convidado', 'participantes', 'alcunhas'])
+        && d.convidado == eu()
+        && d.participantes == [antes.criador, eu()]
+        && d.alcunhas.diff(antes.alcunhas).affectedKeys().hasOnly([eu()])
+        && alcunhaOk(d.alcunhas[eu()]);
+    }
+
+    // ---------------------------------------------------------------- Daily 10
+    // Um documento por jogador e por dia (UTC): a segunda tentativa é uma criação que falha.
+    match /daily/{dia}/jogadas/{uid} {
+      allow read: if autenticado();
+      allow create: if eu() == uid && dia.matches('^[0-9]{8}$') && int(dia) == hoje() && turnoInicial();
+      allow update: if eu() == uid && passo();
+    }
+
+    // ---------------------------------------------------------------- turnos (duelo e Daily 10)
+    // Começa com a pergunta 0 à vista. Depois alterna: responder à pergunta à vista, abrir a seguinte.
+    function turnoInicial() {
+      let d = request.resource.data;
+      return d.keys().hasOnly(['respostas', 'vista', 'vistaEm', 'inicio'])
+        && d.respostas == [] && d.vista == 0
+        && d.vistaEm == request.time && d.inicio == request.time;
+    }
+    function passo() {
+      let a = resource.data;
+      let d = request.resource.data;
+      let n = a.respostas.size();
+      return d.keys().hasOnly(['respostas', 'vista', 'vistaEm', 'inicio'])
+        && d.inicio == a.inicio
+        && (abrir(a, d, n) || responder(a, d, n));
+    }
+    function abrir(a, d, n) {
+      return n == a.vista + 1 && n < 10
+        && d.vista == n && d.vistaEm == request.time && d.respostas == a.respostas;
+    }
+    // A resposta à pergunta à vista: opção -1 (tempo esgotado) a 3, tempo de 0 a 10 000 ms, e o tempo
+    // declarado não pode ser mais de 5 s inferior ao que passou no servidor desde que a pergunta abriu.
+    function responder(a, d, n) {
+      let r = d.respostas[n];
+      return n == a.vista && n < 10
+        && d.vista == a.vista && d.vistaEm == a.vistaEm
+        && d.respostas.size() == n + 1 && (n == 0 || d.respostas[0:n] == a.respostas)
+        && r is map && r.keys().hasOnly(['r', 'ms']) && r.keys().hasAll(['r', 'ms'])
+        && r.r is int && r.ms is int
+        && r.r >= -1 && r.r <= 3 && r.ms >= 0 && r.ms <= 10000
+        && ((r.r == -1 && r.ms == 10000)
+            || request.time <= a.vistaEm + duration.value(r.ms + 5000, 'ms'));
+    }
+
+    // ---------------------------------------------------------------- denúncias e atividade
+    match /denuncias/{id} {
+      allow read: if admin();
+      allow create: if autenticado()
+        && request.resource.data.keys().hasOnly(['pergunta', 'motivo', 'lingua', 'uid', 'em'])
+        && request.resource.data.uid == eu()
+        && request.resource.data.em == request.time
+        && request.resource.data.pergunta is string && request.resource.data.pergunta.size() <= 64
+        && request.resource.data.motivo in ['errada', 'ambigua', 'desatualizada', 'traducao', 'outro']
+        && request.resource.data.lingua in ['pt-PT', 'en-US'];
+    }
+
+    // Um documento por jogador e por dia em que abriu a app: dá o D1 e o D7 do teste fechado.
+    match /atividade/{uid}/dias/{dia} {
+      allow read: if admin();
+      allow create: if eu() == uid && dia.matches('^[0-9]{8}$') && int(dia) == hoje()
+        && request.resource.data.keys().hasOnly(['em']) && request.resource.data.em == request.time;
+    }
+    match /atividade/{uid} {
+      allow read: if admin();
+    }
+
+    // Leitura das métricas: admin vê duelos e turnos de todos.
+    match /{caminho=**} {
+      allow read: if admin();
+    }
+  }
+}
