@@ -20,8 +20,8 @@ de outros desportos passaram de Cultura geral (308 → 277) para Desporto, com o
 | Copa América, vencedor (desde 1975) | 16 |
 | Taça das Nações Africanas, vencedor (teto 20) | 20 |
 | Campeão do mundo de F1, por ano (teto 35) | 35 |
-| Jogos Olímpicos de Verão e de Inverno, cidade-sede | 44 |
-| Modalidade de atletas internacionais | 47 |
+| Jogos Olímpicos de Verão e de Inverno, cidade-sede | 45 |
+| Modalidade de atletas internacionais | 46 |
 | Modalidade de atletas portugueses | 40 |
 
 Só factos fechados (épocas e edições até 2025): nada de plantéis, treinadores ou «detentor atual».
