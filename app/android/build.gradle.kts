@@ -17,6 +17,8 @@ subprojects {
 }
 subprojects {
     project.evaluationDependsOn(":app")
+    // Ver app/build.gradle.kts: o lint de release falha dentro dos plugins do Firebase.
+    tasks.matching { it.name.startsWith("lintVital") }.configureEach { enabled = false }
 }
 
 tasks.register<Delete>("clean") {

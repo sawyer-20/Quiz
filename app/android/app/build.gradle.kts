@@ -46,6 +46,12 @@ android {
         }
     }
 
+    // O lint de release rebenta a analisar o firebase_core (NoSuchMethodError dentro do próprio lint,
+    // CI de 7/12/2026). O lint não muda o APK; fica desligado só no build de release.
+    lint {
+        checkReleaseBuilds = false
+    }
+
     buildTypes {
         release {
             signingConfig = signingConfigs.findByName("quizlux") ?: signingConfigs.getByName("debug")
