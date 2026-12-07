@@ -199,155 +199,127 @@
   "tema": "Football",
   "certa": 2
  },
- "wd-f1-1987": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-atleta-pt-Q2741289": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-f1-2001": {
+ "wd-f1-1990": {
   "tema": "Sports",
   "certa": 0
- },
- "wd-atleta-pt-Q171555": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-atleta-Q82816": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-atleta-Q1189": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-jo-inverno-2006": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-atleta-Q15269": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-atleta-Q77178": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-f1-1956": {
-  "tema": "Sports",
-  "certa": 1
- },
- "wd-f1-1965": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-jo-inverno-1984": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-f1-2005": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-f1-1963": {
-  "tema": "Sports",
-  "certa": 1
- },
- "wd-f1-2000": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-f1-2009": {
-  "tema": "Sports",
-  "certa": 0
- },
- "wd-f1-2002": {
-  "tema": "Sports",
-  "certa": 0
- },
- "wd-atleta-pt-Q241460": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-f1-1970": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-jo-verao-1956": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-atleta-pt-Q440127": {
-  "tema": "Sports",
-  "certa": 1
- },
- "wd-jo-verao-1912": {
-  "tema": "Sports",
-  "certa": 1
- },
- "wd-jo-verao-1964": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-atleta-pt-Q356907": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-jo-verao-1896": {
-  "tema": "Sports",
-  "certa": 1
- },
- "wd-f1-1989": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-atleta-pt-Q86355050": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-f1-1992": {
-  "tema": "Sports",
-  "certa": 1
- },
- "wd-jo-verao-1968": {
-  "tema": "Sports",
-  "certa": 2
  },
  "wd-atleta-pt-Q312777": {
   "tema": "Sports",
   "certa": 0
  },
- "wd-f1-2015": {
+ "wd-f1-2005": {
   "tema": "Sports",
   "certa": 2
  },
- "wd-f1-2016": {
+ "wd-atleta-pt-Q1884969": {
   "tema": "Sports",
-  "certa": 3
+  "certa": 0
  },
- "wd-jo-verao-1960": {
-  "tema": "Sports",
-  "certa": 2
- },
- "wd-atleta-Q11685": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-atleta-Q105542": {
+ "wd-atleta-pt-Q106485788": {
   "tema": "Sports",
   "certa": 1
  },
- "wd-f1-1975": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-f1-1997": {
+ "wd-atleta-Q1191198": {
   "tema": "Sports",
   "certa": 2
  },
- "wd-f1-1950": {
+ "wd-jo-inverno-2022": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-atleta-Q171312": {
+  "tema": "Sports",
+  "certa": 0
+ },
+ "wd-atleta-Q9446": {
+  "tema": "Sports",
+  "certa": 0
+ },
+ "wd-f1-1964": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-f1-1968": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-jo-inverno-1998": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-f1-2010": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-f1-1966": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-f1-2004": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-f1-2011": {
+  "tema": "Sports",
+  "certa": 0
+ },
+ "wd-f1-2006": {
+  "tema": "Sports",
+  "certa": 1
+ },
+ "wd-atleta-pt-Q26237624": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-f1-1972": {
+  "tema": "Sports",
+  "certa": 0
+ },
+ "wd-jo-verao-1956": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-atleta-pt-Q460483": {
+  "tema": "Sports",
+  "certa": 0
+ },
+ "wd-jo-verao-1924": {
+  "tema": "Sports",
+  "certa": 0
+ },
+ "wd-jo-verao-1964": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-atleta-pt-Q443027": {
+  "tema": "Sports",
+  "certa": 1
+ },
+ "wd-jo-verao-1904": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-f1-1992": {
+  "tema": "Sports",
+  "certa": 1
+ },
+ "wd-f1-1955": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-f1-1995": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-jo-verao-1968": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-atleta-pt-Q356907": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-f1-2019": {
   "tema": "Sports",
   "certa": 1
  },
@@ -355,48 +327,76 @@
   "tema": "Sports",
   "certa": 3
  },
- "wd-atleta-Q230156": {
-  "tema": "Sports",
-  "certa": 1
- },
- "wd-atleta-Q4262660": {
-  "tema": "Sports",
-  "certa": 0
- },
- "wd-f1-2014": {
-  "tema": "Sports",
-  "certa": 0
- },
- "wd-atleta-Q54812588": {
-  "tema": "Sports",
-  "certa": 1
- },
- "wd-atleta-Q367277": {
-  "tema": "Sports",
-  "certa": 3
- },
- "wd-atleta-Q9446": {
-  "tema": "Sports",
-  "certa": 0
- },
- "wd-f1-2011": {
-  "tema": "Sports",
-  "certa": 0
- },
- "wd-atleta-Q101942": {
+ "wd-jo-verao-1960": {
   "tema": "Sports",
   "certa": 2
  },
- "wd-atleta-pt-Q26237624": {
+ "wd-atleta-Q1189": {
   "tema": "Sports",
   "certa": 3
  },
- "wd-atleta-Q30767": {
+ "wd-atleta-Q106807": {
   "tema": "Sports",
-  "certa": 3
+  "certa": 2
+ },
+ "wd-f1-1978": {
+  "tema": "Sports",
+  "certa": 0
+ },
+ "wd-f1-1999": {
+  "tema": "Sports",
+  "certa": 1
+ },
+ "wd-f1-1957": {
+  "tema": "Sports",
+  "certa": 1
+ },
+ "wd-jo-inverno-1928": {
+  "tema": "Sports",
+  "certa": 1
  },
  "wd-atleta-Q231630": {
   "tema": "Sports",
   "certa": 2
+ },
+ "wd-atleta-pt-Q3374111": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-atleta-Q17466583": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-atleta-pt-Q271034": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-atleta-pt-Q236416": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-atleta-Q7520267": {
+  "tema": "Sports",
+  "certa": 1
+ },
+ "wd-atleta-Q42311": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-atleta-pt-Q1338865": {
+  "tema": "Sports",
+  "certa": 3
+ },
+ "wd-f1-2012": {
+  "tema": "Sports",
+  "certa": 1
+ },
+ "wd-atleta-Q104506": {
+  "tema": "Sports",
+  "certa": 2
+ },
+ "wd-atleta-pt-Q270229": {
+  "tema": "Sports",
+  "certa": 3
  }
 }

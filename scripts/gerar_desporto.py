@@ -30,12 +30,27 @@ def sem_acentos(s):
     return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
 
 
+def nome_ok(pt, en):
+    """Nomes de pessoas: pt e en têm de coincidir (tirando acentos). Apanha vandalismo nas
+    etiquetas (encontrado a 7/12/2026: «Niki pls», «Andy Murray Bartoli») e transliterações
+    diferentes nos dois idiomas, que saem por prudência."""
+    return sem_acentos(pt) == sem_acentos(en)
+
+
 def ano_label(s):
     m = re.search(r"(\d{4})", s)
     return int(m.group(1)) if m else None
 
 
 # ---------------------------------------------------------------- Jogos Olímpicos
+# Encontrados na auditoria cega de 7/12/2026 (ronda 4): o Wikidata tem o vencedor errado
+# (Copa América de 1993: venceu a Argentina) ou a edição não teve uma só cidade-sede
+# (Melbourne 1956: o hipismo foi em Estocolmo).
+ERROS_AUDITORIA = {("copaamerica", 1993), ("jo-verao", 1956), ("can", 1959)}  # 1959: venceu a RAU
+# Forma corrente em pt-PT (texto): a etiqueta pt do Wikidata vem em alemão.
+CIDADES_PT = {"Sankt-Moritz": "St. Moritz"}
+
+
 def olimpicos(serie, chave, nome_pt, nome_en):
     # Só edições realizadas (com número de participantes, P1132: as canceladas de 1916, 1940 e
     # 1944 não o têm) e com uma única localidade (as edições repartidas por várias saem).
@@ -50,9 +65,10 @@ SELECT ?e ?el ?c ?cpt ?cen WHERE {{
     por = {}
     for r in rows:
         y = ano_label(r["el"])
-        if y and y <= ULTIMO_ANO:
-            por.setdefault((r["e"], y), set()).add((r["cpt"], r["cen"]))
-    pool = sorted({c for s in por.values() for c in s})
+        if y and y <= ULTIMO_ANO and (chave, y) not in ERROS_AUDITORIA:
+            por.setdefault((r["e"], y), set()).add((CIDADES_PT.get(r["cpt"], r["cpt"]), r["cen"]))
+    # Distratores só de edições com uma única cidade (não «Clareira Vermelha», sede parcial).
+    pool = sorted({c for s in por.values() if len(s) == 1 for c in s})
     out = []
     for (e, y), s in sorted(por.items(), key=lambda x: x[0][1]):
         if len(s) != 1:
@@ -78,11 +94,14 @@ SELECT ?e ?el ?w ?wpt ?wen WHERE {
     for r in rows:
         y = ano_label(r["el"])
         if y and y <= ULTIMO_ANO:
+            if not nome_ok(r["wpt"], r["wen"]):
+                por.setdefault(y, set()).add(("?", "?"))  # ano sai (e o nome não serve de distrator)
+                continue
             por.setdefault(y, set()).add((r["wpt"], r["wen"]))
-    pool = sorted({c for s in por.values() for c in s})
+    pool = sorted({c for s in por.values() for c in s if c[0] != "?"})
     out = []
     for y, s in sorted(por.items()):
-        if len(s) != 1:
+        if len(s) != 1 or ("?", "?") in s:
             continue
         c = next(iter(s)); er = distratores(c[0], pool)
         if er:
@@ -170,7 +189,7 @@ def campeao_pt():
         if er:
             ep = f"{a}/{str(a + 1)[2:]}"
             q = pergunta("pt-campeao", "Football", "Futebol português", 3 if a >= 1990 else 4,
-                         f"Que clube foi campeão nacional de futebol na época de {ep}?",
+                         f"Que clube foi campeão nacional de futebol em Portugal na época de {ep}?",
                          f"Which club won the Portuguese football league in the {a}–{str(a + 1)[2:]} season?",
                          c, er, e)
             q["id"] = f"wd-ptcampeao-{a}"; out.append(q)
@@ -230,7 +249,8 @@ SELECT ?e ?el ?wc ?wpt ?wen WHERE {{
         y = ano_label(r["el"])
         if y and desde <= y <= ULTIMO_ANO:
             por.setdefault((y, r["e"]), {})[(r["wpt"], r["wen"])] = qid(r["wc"])
-    validos = {k: d for k, d in por.items() if len(d) == 1 and not set(d.values()) & set(excluir_paises)}
+    validos = {k: d for k, d in por.items() if len(d) == 1 and not set(d.values()) & set(excluir_paises)
+              and (chave, k[0]) not in ERROS_AUDITORIA}
     anos = [k[0] for k in validos]
     pool = sorted({c for d in validos.values() for c in d})
     out = []
@@ -289,10 +309,7 @@ SELECT ?p ?ppt ?pen ?k (GROUP_CONCAT(DISTINCT STR(?s2); separator=" ") AS ?todas
         if not todas <= set(MODALIDADES):
             continue  # alguma modalidade fora da lista: pode ser ambígua
         grupos = {MODALIDADES[x] for x in todas}
-        if len(grupos) != 1 or not limpo(r["ppt"]):
-            continue
-        # Etiqueta pt diferente da en (além de acentos) é sinal de gralha («Neemais Queta»).
-        if portugueses and sem_acentos(r["ppt"]) != sem_acentos(r["pen"]):
+        if len(grupos) != 1 or not limpo(r["ppt"]) or not nome_ok(r["ppt"], r["pen"]):
             continue
         pessoas[r["p"]] = (r["ppt"], r["pen"], next(iter(grupos)), int(r["k"]))
     # Homónimos: sai quem partilha o nome com outra pessoa da mesma nacionalidade com página

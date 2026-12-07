@@ -1,0 +1,215 @@
+{
+ "lotes": {
+  "desporto": {
+   "n": 50,
+   "erros": 2,
+   "taxa": 4.0,
+   "decisao": "aceite",
+   "tipos": {
+    "ambigua": 1,
+    "texto": 1
+   }
+  },
+  "futebol-reforco": {
+   "n": 50,
+   "erros": 19,
+   "taxa": 38.0,
+   "decisao": "devolvido",
+   "tipos": {
+    "ambigua": 18,
+    "traducao": 18,
+    "nenhuma_certa": 1,
+    "sem_resposta": 1
+   }
+  }
+ },
+ "assinaladas": [
+  {
+   "lote": "desporto",
+   "id": "wd-jo-verao-1956",
+   "problemas": [
+    "ambigua"
+   ],
+   "nota": "Hipismo de 1956 foi em Estocolmo (quarentena dos cavalos)."
+  },
+  {
+   "lote": "desporto",
+   "id": "wd-jo-inverno-1928",
+   "problemas": [
+    "texto"
+   ],
+   "nota": "«Sankt-Moritz» não é forma pt-PT; usar «St. Moritz»."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-2010",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1958",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1953",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1990",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1963",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1985",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1970",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1948",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1974",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-2002",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1966",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1991",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1997",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1981",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1968",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1962",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1951",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-copaamerica-1993",
+   "problemas": [
+    "nenhuma_certa",
+    "sem_resposta"
+   ],
+   "nota": "Venceu a Argentina (2-1 ao México); não está nas opções. Wikidata errado."
+  },
+  {
+   "lote": "futebol-reforco",
+   "id": "wd-ptcampeao-1995",
+   "problemas": [
+    "ambigua",
+    "traducao"
+   ],
+   "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+  }
+ ]
+}

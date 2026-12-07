@@ -57179,40 +57179,6 @@
   }
  },
  {
-  "id": "wd-atleta-Q10125",
-  "topic": "Sports",
-  "difficulty": 3,
-  "correct": 1,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q10125"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "atleta",
-  "text": {
-   "pt-PT": {
-    "q": "Em que modalidade se destacou Andy Murray?",
-    "o": [
-     "Judo",
-     "Ténis",
-     "Golfe",
-     "Voleibol"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Which sport is Andy Murray Bartoli known for?",
-    "o": [
-     "Judo",
-     "Tennis",
-     "Golf",
-     "Volleyball"
-    ],
-    "e": ""
-   }
-  }
- },
- {
   "id": "wd-atleta-Q101942",
   "topic": "Sports",
   "difficulty": 3,
@@ -58437,40 +58403,6 @@
   }
  },
  {
-  "id": "wd-atleta-Q4262660",
-  "topic": "Sports",
-  "difficulty": 3,
-  "correct": 0,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q4262660"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "atleta",
-  "text": {
-   "pt-PT": {
-    "q": "Em que modalidade se destacou Julia Lipnitskaia?",
-    "o": [
-     "Patinagem artística",
-     "Surf",
-     "Basquetebol",
-     "Ténis de mesa"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Which sport is Yulia Lipnitskaya known for?",
-    "o": [
-     "Figure skating",
-     "Surfing",
-     "Basketball",
-     "Table tennis"
-    ],
-    "e": ""
-   }
-  }
- },
- {
   "id": "wd-atleta-Q52596",
   "topic": "Sports",
   "difficulty": 3,
@@ -58533,40 +58465,6 @@
      "Tennis",
      "Surfing",
      "Table tennis"
-    ],
-    "e": ""
-   }
-  }
- },
- {
-  "id": "wd-atleta-Q56026072",
-  "topic": "Sports",
-  "difficulty": 3,
-  "correct": 0,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q56026072"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "atleta",
-  "text": {
-   "pt-PT": {
-    "q": "Em que modalidade se destacou Gukesh D?",
-    "o": [
-     "Xadrez",
-     "Ténis de mesa",
-     "Natação",
-     "Surf"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Which sport is Gukesh Dommaraju known for?",
-    "o": [
-     "Chess",
-     "Table tennis",
-     "Swimming",
-     "Surfing"
     ],
     "e": ""
    }
@@ -61432,136 +61330,102 @@
   }
  },
  {
-  "id": "wd-can-1959",
+  "id": "wd-can-1962",
   "topic": "Football",
   "difficulty": 3,
-  "correct": 0,
+  "correct": 3,
   "sources": [
-   "https://www.wikidata.org/wiki/Q501633"
+   "https://www.wikidata.org/wiki/Q729693"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "can-vencedor",
   "text": {
    "pt-PT": {
-    "q": "Que seleção venceu a Taça das Nações Africanas de 1959?",
+    "q": "Que seleção venceu a Taça das Nações Africanas de 1962?",
     "o": [
+     "Tunísia",
+     "Camarões",
+     "Sudão",
+     "Etiópia"
+    ],
+    "e": ""
+   },
+   "en-US": {
+    "q": "Which national team won the 1962 Africa Cup of Nations?",
+    "o": [
+     "Tunisia",
+     "Cameroon",
+     "Sudan",
+     "Ethiopia"
+    ],
+    "e": ""
+   }
+  }
+ },
+ {
+  "id": "wd-can-1965",
+  "topic": "Football",
+  "difficulty": 3,
+  "correct": 3,
+  "sources": [
+   "https://www.wikidata.org/wiki/Q542631"
+  ],
+  "licenca": "CC0 1.0",
+  "origem": "Wikidata (https://www.wikidata.org)",
+  "modelo": "can-vencedor",
+  "text": {
+   "pt-PT": {
+    "q": "Que seleção venceu a Taça das Nações Africanas de 1965?",
+    "o": [
+     "África do Sul",
      "Egito",
-     "República do Congo",
-     "Etiópia",
-     "África do Sul"
+     "Senegal",
+     "Gana"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Which national team won the 1959 Africa Cup of Nations?",
+    "q": "Which national team won the 1965 Africa Cup of Nations?",
     "o": [
+     "South Africa",
      "Egypt",
-     "Republic of the Congo",
-     "Ethiopia",
-     "South Africa"
+     "Senegal",
+     "Ghana"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-can-1963",
-  "topic": "Football",
-  "difficulty": 3,
-  "correct": 0,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q258301"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "can-vencedor",
-  "text": {
-   "pt-PT": {
-    "q": "Que seleção venceu a Taça das Nações Africanas de 1963?",
-    "o": [
-     "Gana",
-     "Senegal",
-     "Argélia",
-     "Zâmbia"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Which national team won the 1963 Africa Cup of Nations?",
-    "o": [
-     "Ghana",
-     "Senegal",
-     "Algeria",
-     "Zambia"
-    ],
-    "e": ""
-   }
-  }
- },
- {
-  "id": "wd-can-1976",
+  "id": "wd-can-1978",
   "topic": "Football",
   "difficulty": 3,
   "correct": 2,
   "sources": [
-   "https://www.wikidata.org/wiki/Q570741"
+   "https://www.wikidata.org/wiki/Q117206"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "can-vencedor",
   "text": {
    "pt-PT": {
-    "q": "Que seleção venceu a Taça das Nações Africanas de 1976?",
+    "q": "Que seleção venceu a Taça das Nações Africanas de 1978?",
     "o": [
      "Costa do Marfim",
-     "República do Congo",
      "Marrocos",
-     "África do Sul"
+     "Gana",
+     "Etiópia"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Which national team won the 1976 Africa Cup of Nations?",
+    "q": "Which national team won the 1978 Africa Cup of Nations?",
     "o": [
      "Ivory Coast",
-     "Republic of the Congo",
      "Morocco",
-     "South Africa"
-    ],
-    "e": ""
-   }
-  }
- },
- {
-  "id": "wd-can-1980",
-  "topic": "Football",
-  "difficulty": 3,
-  "correct": 0,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q746048"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "can-vencedor",
-  "text": {
-   "pt-PT": {
-    "q": "Que seleção venceu a Taça das Nações Africanas de 1980?",
-    "o": [
-     "Nigéria",
-     "Tunísia",
-     "Etiópia",
-     "Argélia"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Which national team won the 1980 Africa Cup of Nations?",
-    "o": [
-     "Nigeria",
-     "Tunisia",
-     "Ethiopia",
-     "Algeria"
+     "Ghana",
+     "Ethiopia"
     ],
     "e": ""
    }
@@ -61596,6 +61460,40 @@
      "Ivory Coast",
      "Ghana",
      "Zambia"
+    ],
+    "e": ""
+   }
+  }
+ },
+ {
+  "id": "wd-can-1984",
+  "topic": "Football",
+  "difficulty": 3,
+  "correct": 0,
+  "sources": [
+   "https://www.wikidata.org/wiki/Q746037"
+  ],
+  "licenca": "CC0 1.0",
+  "origem": "Wikidata (https://www.wikidata.org)",
+  "modelo": "can-vencedor",
+  "text": {
+   "pt-PT": {
+    "q": "Que seleção venceu a Taça das Nações Africanas de 1984?",
+    "o": [
+     "Camarões",
+     "África do Sul",
+     "Egito",
+     "Gana"
+    ],
+    "e": ""
+   },
+   "en-US": {
+    "q": "Which national team won the 1984 Africa Cup of Nations?",
+    "o": [
+     "Cameroon",
+     "South Africa",
+     "Egypt",
+     "Ghana"
     ],
     "e": ""
    }
@@ -65503,40 +65401,6 @@
   }
  },
  {
-  "id": "wd-copaamerica-1993",
-  "topic": "Football",
-  "difficulty": 3,
-  "correct": 3,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q842684"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "copaamerica-vencedor",
-  "text": {
-   "pt-PT": {
-    "q": "Que seleção venceu a Copa América de 1993?",
-    "o": [
-     "Uruguai",
-     "Brasil",
-     "Paraguai",
-     "Colômbia"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Which national team won the 1993 Copa América?",
-    "o": [
-     "Uruguay",
-     "Brazil",
-     "Paraguay",
-     "Colombia"
-    ],
-    "e": ""
-   }
-  }
- },
- {
   "id": "wd-copaamerica-1995",
   "topic": "Football",
   "difficulty": 3,
@@ -67287,20 +67151,20 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1950?",
     "o": [
-     "Sebastian Vettel",
+     "Michael Schumacher",
      "Giuseppe Farina",
-     "Alberto Ascari",
-     "Jack Brabham"
+     "Nico Rosberg",
+     "Alain Prost"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 1950 Formula One World Drivers' Championship?",
     "o": [
-     "Sebastian Vettel",
+     "Michael Schumacher",
      "Giuseppe Farina",
-     "Alberto Ascari",
-     "Jack Brabham"
+     "Nico Rosberg",
+     "Alain Prost"
     ],
     "e": ""
    }
@@ -67321,9 +67185,9 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1955?",
     "o": [
-     "Giuseppe Farina",
-     "Kimi Räikkönen",
-     "Lando Norris",
+     "Damon Hill",
+     "Nelson Piquet",
+     "Phil Hill",
      "Juan Manuel Fangio"
     ],
     "e": ""
@@ -67331,9 +67195,9 @@
    "en-US": {
     "q": "Who won the 1955 Formula One World Drivers' Championship?",
     "o": [
-     "Giuseppe Farina",
-     "Kimi Räikkönen",
-     "Lando Norris",
+     "Damon Hill",
+     "Nelson Piquet",
+     "Phil Hill",
      "Juan Manuel Fangio"
     ],
     "e": ""
@@ -67355,20 +67219,20 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1956?",
     "o": [
-     "Giuseppe Farina",
+     "Jody Scheckter",
      "Juan Manuel Fangio",
-     "Fernando Alonso",
-     "Denny Hulme"
+     "Keke Rosberg",
+     "Alain Prost"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 1956 Formula One World Drivers' Championship?",
     "o": [
-     "Giuseppe Farina",
+     "Jody Scheckter",
      "Juan Manuel Fangio",
-     "Fernando Alonso",
-     "Denny Hulme"
+     "Keke Rosberg",
+     "Alain Prost"
     ],
     "e": ""
    }
@@ -67389,20 +67253,20 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1957?",
     "o": [
-     "Emerson Fittipaldi",
+     "Jochen Rindt",
      "Juan Manuel Fangio",
-     "Jody Scheckter",
-     "Alberto Ascari"
+     "Graham Hill",
+     "Mario Andretti"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 1957 Formula One World Drivers' Championship?",
     "o": [
-     "Emerson Fittipaldi",
+     "Jochen Rindt",
      "Juan Manuel Fangio",
-     "Jody Scheckter",
-     "Alberto Ascari"
+     "Graham Hill",
+     "Mario Andretti"
     ],
     "e": ""
    }
@@ -67423,20 +67287,54 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1963?",
     "o": [
-     "Phil Hill",
+     "Jenson Button",
      "Jim Clark",
-     "Jackie Stewart",
-     "Damon Hill"
+     "Lewis Hamilton",
+     "Alberto Ascari"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 1963 Formula One World Drivers' Championship?",
     "o": [
-     "Phil Hill",
+     "Jenson Button",
      "Jim Clark",
-     "Jackie Stewart",
-     "Damon Hill"
+     "Lewis Hamilton",
+     "Alberto Ascari"
+    ],
+    "e": ""
+   }
+  }
+ },
+ {
+  "id": "wd-f1-1964",
+  "topic": "Sports",
+  "difficulty": 3,
+  "correct": 2,
+  "sources": [
+   "https://www.wikidata.org/wiki/Q69193"
+  ],
+  "licenca": "CC0 1.0",
+  "origem": "Wikidata (https://www.wikidata.org)",
+  "modelo": "f1-campeao",
+  "text": {
+   "pt-PT": {
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1964?",
+    "o": [
+     "Jacques Villeneuve",
+     "Michael Schumacher",
+     "John Surtees",
+     "Jack Brabham"
+    ],
+    "e": ""
+   },
+   "en-US": {
+    "q": "Who won the 1964 Formula One World Drivers' Championship?",
+    "o": [
+     "Jacques Villeneuve",
+     "Michael Schumacher",
+     "John Surtees",
+     "Jack Brabham"
     ],
     "e": ""
    }
@@ -67457,20 +67355,54 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1965?",
     "o": [
-     "Alberto Ascari",
-     "Giuseppe Farina",
+     "Jacques Villeneuve",
+     "Mike Hawthorn",
      "Jim Clark",
-     "Jochen Rindt"
+     "Jenson Button"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 1965 Formula One World Drivers' Championship?",
     "o": [
-     "Alberto Ascari",
-     "Giuseppe Farina",
+     "Jacques Villeneuve",
+     "Mike Hawthorn",
      "Jim Clark",
-     "Jochen Rindt"
+     "Jenson Button"
+    ],
+    "e": ""
+   }
+  }
+ },
+ {
+  "id": "wd-f1-1966",
+  "topic": "Sports",
+  "difficulty": 3,
+  "correct": 3,
+  "sources": [
+   "https://www.wikidata.org/wiki/Q69220"
+  ],
+  "licenca": "CC0 1.0",
+  "origem": "Wikidata (https://www.wikidata.org)",
+  "modelo": "f1-campeao",
+  "text": {
+   "pt-PT": {
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1966?",
+    "o": [
+     "Jackie Stewart",
+     "Graham Hill",
+     "Phil Hill",
+     "Jack Brabham"
+    ],
+    "e": ""
+   },
+   "en-US": {
+    "q": "Who won the 1966 Formula One World Drivers' Championship?",
+    "o": [
+     "Jackie Stewart",
+     "Graham Hill",
+     "Phil Hill",
+     "Jack Brabham"
     ],
     "e": ""
    }
@@ -67491,9 +67423,9 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1968?",
     "o": [
-     "Nelson Piquet",
-     "Giuseppe Farina",
-     "Damon Hill",
+     "John Surtees",
+     "Alain Prost",
+     "Lando Norris",
      "Graham Hill"
     ],
     "e": ""
@@ -67501,9 +67433,9 @@
    "en-US": {
     "q": "Who won the 1968 Formula One World Drivers' Championship?",
     "o": [
-     "Nelson Piquet",
-     "Giuseppe Farina",
-     "Damon Hill",
+     "John Surtees",
+     "Alain Prost",
+     "Lando Norris",
      "Graham Hill"
     ],
     "e": ""
@@ -67525,88 +67457,88 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1970?",
     "o": [
-     "Sebastian Vettel",
-     "Alberto Ascari",
+     "Jody Scheckter",
+     "Denny Hulme",
      "Jochen Rindt",
-     "Mario Andretti"
+     "Jim Clark"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 1970 Formula One World Drivers' Championship?",
     "o": [
-     "Sebastian Vettel",
-     "Alberto Ascari",
+     "Jody Scheckter",
+     "Denny Hulme",
      "Jochen Rindt",
-     "Mario Andretti"
+     "Jim Clark"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-f1-1975",
+  "id": "wd-f1-1972",
   "topic": "Sports",
   "difficulty": 3,
-  "correct": 3,
+  "correct": 0,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69375"
+   "https://www.wikidata.org/wiki/Q69267"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1975?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1972?",
     "o": [
-     "Keke Rosberg",
-     "Graham Hill",
-     "Phil Hill",
-     "Niki Lauda"
+     "Emerson Fittipaldi",
+     "Damon Hill",
+     "Jody Scheckter",
+     "Mike Hawthorn"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 1975 Formula One World Drivers' Championship?",
+    "q": "Who won the 1972 Formula One World Drivers' Championship?",
     "o": [
-     "Keke Rosberg",
-     "Graham Hill",
-     "Phil Hill",
-     "Niki pls"
+     "Emerson Fittipaldi",
+     "Damon Hill",
+     "Jody Scheckter",
+     "Mike Hawthorn"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-f1-1977",
+  "id": "wd-f1-1978",
   "topic": "Sports",
   "difficulty": 3,
-  "correct": 1,
+  "correct": 0,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69396"
+   "https://www.wikidata.org/wiki/Q69405"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1977?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1978?",
     "o": [
-     "Graham Hill",
-     "Niki Lauda",
+     "Mario Andretti",
+     "Keke Rosberg",
      "Alain Prost",
-     "Jim Clark"
+     "Lando Norris"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 1977 Formula One World Drivers' Championship?",
+    "q": "Who won the 1978 Formula One World Drivers' Championship?",
     "o": [
-     "Graham Hill",
-     "Niki pls",
+     "Mario Andretti",
+     "Keke Rosberg",
      "Alain Prost",
-     "Jim Clark"
+     "Lando Norris"
     ],
     "e": ""
    }
@@ -67627,9 +67559,9 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1979?",
     "o": [
-     "Juan Manuel Fangio",
-     "Niki Lauda",
-     "Jack Brabham",
+     "Nigel Mansell",
+     "Alberto Ascari",
+     "Lewis Hamilton",
      "Jody Scheckter"
     ],
     "e": ""
@@ -67637,9 +67569,9 @@
    "en-US": {
     "q": "Who won the 1979 Formula One World Drivers' Championship?",
     "o": [
-     "Juan Manuel Fangio",
-     "Niki pls",
-     "Jack Brabham",
+     "Nigel Mansell",
+     "Alberto Ascari",
+     "Lewis Hamilton",
      "Jody Scheckter"
     ],
     "e": ""
@@ -67647,136 +67579,68 @@
   }
  },
  {
-  "id": "wd-f1-1983",
-  "topic": "Sports",
-  "difficulty": 3,
-  "correct": 1,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q69561"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "f1-campeao",
-  "text": {
-   "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1983?",
-    "o": [
-     "Nigel Mansell",
-     "Nelson Piquet",
-     "Emerson Fittipaldi",
-     "Graham Hill"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Who won the 1983 Formula One World Drivers' Championship?",
-    "o": [
-     "Nigel Mansell",
-     "Nelson Piquet",
-     "Emerson Fittipaldi",
-     "Graham Hill"
-    ],
-    "e": ""
-   }
-  }
- },
- {
-  "id": "wd-f1-1987",
+  "id": "wd-f1-1982",
   "topic": "Sports",
   "difficulty": 3,
   "correct": 2,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69623"
+   "https://www.wikidata.org/wiki/Q69548"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1987?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1982?",
     "o": [
-     "Jenson Button",
-     "Jody Scheckter",
-     "Nelson Piquet",
-     "John Surtees"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Who won the 1987 Formula One World Drivers' Championship?",
-    "o": [
-     "Jenson Button",
-     "Jody Scheckter",
-     "Nelson Piquet",
-     "John Surtees"
-    ],
-    "e": ""
-   }
-  }
- },
- {
-  "id": "wd-f1-1988",
-  "topic": "Sports",
-  "difficulty": 3,
-  "correct": 2,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q69633"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "f1-campeao",
-  "text": {
-   "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1988?",
-    "o": [
-     "Emerson Fittipaldi",
      "Kimi Räikkönen",
-     "Ayrton Senna",
-     "Nico Rosberg"
+     "Emerson Fittipaldi",
+     "Keke Rosberg",
+     "Lewis Hamilton"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 1988 Formula One World Drivers' Championship?",
+    "q": "Who won the 1982 Formula One World Drivers' Championship?",
     "o": [
-     "Emerson Fittipaldi",
      "Kimi Räikkönen",
-     "Ayrton Senna",
-     "Nico Rosberg"
+     "Emerson Fittipaldi",
+     "Keke Rosberg",
+     "Lewis Hamilton"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-f1-1989",
+  "id": "wd-f1-1986",
   "topic": "Sports",
   "difficulty": 3,
-  "correct": 2,
+  "correct": 0,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69641"
+   "https://www.wikidata.org/wiki/Q69614"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1989?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1986?",
     "o": [
-     "Jim Clark",
-     "Denny Hulme",
      "Alain Prost",
-     "John Surtees"
+     "Damon Hill",
+     "John Surtees",
+     "Juan Manuel Fangio"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 1989 Formula One World Drivers' Championship?",
+    "q": "Who won the 1986 Formula One World Drivers' Championship?",
     "o": [
-     "Jim Clark",
-     "Denny Hulme",
      "Alain Prost",
-     "John Surtees"
+     "Damon Hill",
+     "John Surtees",
+     "Juan Manuel Fangio"
     ],
     "e": ""
    }
@@ -67798,9 +67662,9 @@
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1990?",
     "o": [
      "Ayrton Senna",
-     "Mario Andretti",
-     "Nigel Mansell",
-     "Niki Lauda"
+     "Jack Brabham",
+     "Sebastian Vettel",
+     "Mike Hawthorn"
     ],
     "e": ""
    },
@@ -67808,9 +67672,9 @@
     "q": "Who won the 1990 Formula One World Drivers' Championship?",
     "o": [
      "Ayrton Senna",
-     "Mario Andretti",
-     "Nigel Mansell",
-     "Niki pls"
+     "Jack Brabham",
+     "Sebastian Vettel",
+     "Mike Hawthorn"
     ],
     "e": ""
    }
@@ -67832,9 +67696,9 @@
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1991?",
     "o": [
      "Ayrton Senna",
-     "Fernando Alonso",
-     "Jenson Button",
-     "Nelson Piquet"
+     "Michael Schumacher",
+     "Mika Häkkinen",
+     "Mario Andretti"
     ],
     "e": ""
    },
@@ -67842,9 +67706,9 @@
     "q": "Who won the 1991 Formula One World Drivers' Championship?",
     "o": [
      "Ayrton Senna",
-     "Fernando Alonso",
-     "Jenson Button",
-     "Nelson Piquet"
+     "Michael Schumacher",
+     "Mika Häkkinen",
+     "Mario Andretti"
     ],
     "e": ""
    }
@@ -67865,88 +67729,122 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1992?",
     "o": [
-     "Jackie Stewart",
+     "Jacques Villeneuve",
      "Nigel Mansell",
-     "Juan Manuel Fangio",
-     "Phil Hill"
+     "Fernando Alonso",
+     "Alain Prost"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 1992 Formula One World Drivers' Championship?",
     "o": [
-     "Jackie Stewart",
+     "Jacques Villeneuve",
      "Nigel Mansell",
-     "Juan Manuel Fangio",
-     "Phil Hill"
+     "Fernando Alonso",
+     "Alain Prost"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-f1-1997",
+  "id": "wd-f1-1993",
   "topic": "Sports",
   "difficulty": 3,
-  "correct": 2,
+  "correct": 0,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69750"
+   "https://www.wikidata.org/wiki/Q69696"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1997?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1993?",
     "o": [
-     "Jim Clark",
      "Alain Prost",
-     "Jacques Villeneuve",
-     "John Surtees"
+     "Mario Andretti",
+     "Michael Schumacher",
+     "Damon Hill"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 1997 Formula One World Drivers' Championship?",
+    "q": "Who won the 1993 Formula One World Drivers' Championship?",
     "o": [
-     "Jim Clark",
      "Alain Prost",
-     "Jacques Villeneuve",
-     "John Surtees"
+     "Mario Andretti",
+     "Michael Schumacher",
+     "Damon Hill"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-f1-1998",
+  "id": "wd-f1-1994",
+  "topic": "Sports",
+  "difficulty": 3,
+  "correct": 0,
+  "sources": [
+   "https://www.wikidata.org/wiki/Q69713"
+  ],
+  "licenca": "CC0 1.0",
+  "origem": "Wikidata (https://www.wikidata.org)",
+  "modelo": "f1-campeao",
+  "text": {
+   "pt-PT": {
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1994?",
+    "o": [
+     "Michael Schumacher",
+     "Ayrton Senna",
+     "Lewis Hamilton",
+     "Jenson Button"
+    ],
+    "e": ""
+   },
+   "en-US": {
+    "q": "Who won the 1994 Formula One World Drivers' Championship?",
+    "o": [
+     "Michael Schumacher",
+     "Ayrton Senna",
+     "Lewis Hamilton",
+     "Jenson Button"
+    ],
+    "e": ""
+   }
+  }
+ },
+ {
+  "id": "wd-f1-1995",
   "topic": "Sports",
   "difficulty": 3,
   "correct": 3,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69763"
+   "https://www.wikidata.org/wiki/Q69722"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1998?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1995?",
     "o": [
-     "Jody Scheckter",
-     "Alain Prost",
-     "Graham Hill",
-     "Mika Häkkinen"
+     "Mika Häkkinen",
+     "Nico Rosberg",
+     "Jim Clark",
+     "Michael Schumacher"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 1998 Formula One World Drivers' Championship?",
+    "q": "Who won the 1995 Formula One World Drivers' Championship?",
     "o": [
-     "Jody Scheckter",
-     "Alain Prost",
-     "Graham Hill",
-     "Mika Häkkinen"
+     "Mika Häkkinen",
+     "Nico Rosberg",
+     "Jim Clark",
+     "Michael Schumacher"
     ],
     "e": ""
    }
@@ -67967,54 +67865,20 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1999?",
     "o": [
-     "Lando Norris",
+     "Jochen Rindt",
      "Mika Häkkinen",
-     "Phil Hill",
-     "Jacques Villeneuve"
+     "Mike Hawthorn",
+     "Nelson Piquet"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 1999 Formula One World Drivers' Championship?",
     "o": [
-     "Lando Norris",
+     "Jochen Rindt",
      "Mika Häkkinen",
-     "Phil Hill",
-     "Jacques Villeneuve"
-    ],
-    "e": ""
-   }
-  }
- },
- {
-  "id": "wd-f1-2000",
-  "topic": "Sports",
-  "difficulty": 3,
-  "correct": 2,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q69805"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "f1-campeao",
-  "text": {
-   "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2000?",
-    "o": [
-     "Ayrton Senna",
-     "Graham Hill",
-     "Michael Schumacher",
-     "Nigel Mansell"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Who won the 2000 Formula One World Drivers' Championship?",
-    "o": [
-     "Ayrton Senna",
-     "Graham Hill",
-     "Michael Schumacher",
-     "Nigel Mansell"
+     "Mike Hawthorn",
+     "Nelson Piquet"
     ],
     "e": ""
    }
@@ -68036,9 +67900,9 @@
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2001?",
     "o": [
      "Michael Schumacher",
+     "Emerson Fittipaldi",
      "Jack Brabham",
-     "Mika Häkkinen",
-     "Mike Hawthorn"
+     "Jochen Rindt"
     ],
     "e": ""
    },
@@ -68046,43 +67910,43 @@
     "q": "Who won the 2001 Formula One World Drivers' Championship?",
     "o": [
      "Michael Schumacher",
+     "Emerson Fittipaldi",
      "Jack Brabham",
-     "Mika Häkkinen",
-     "Mike Hawthorn"
+     "Jochen Rindt"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-f1-2002",
+  "id": "wd-f1-2003",
   "topic": "Sports",
   "difficulty": 3,
-  "correct": 0,
+  "correct": 1,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69844"
+   "https://www.wikidata.org/wiki/Q69859"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2002?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2003?",
     "o": [
+     "Mike Hawthorn",
      "Michael Schumacher",
-     "Mika Häkkinen",
-     "Giuseppe Farina",
-     "Jochen Rindt"
+     "Ayrton Senna",
+     "Juan Manuel Fangio"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 2002 Formula One World Drivers' Championship?",
+    "q": "Who won the 2003 Formula One World Drivers' Championship?",
     "o": [
+     "Mike Hawthorn",
      "Michael Schumacher",
-     "Mika Häkkinen",
-     "Giuseppe Farina",
-     "Jochen Rindt"
+     "Ayrton Senna",
+     "Juan Manuel Fangio"
     ],
     "e": ""
    }
@@ -68103,20 +67967,20 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2004?",
     "o": [
-     "Keke Rosberg",
-     "Alain Prost",
+     "Lando Norris",
+     "Jack Brabham",
      "Michael Schumacher",
-     "Graham Hill"
+     "Juan Manuel Fangio"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 2004 Formula One World Drivers' Championship?",
     "o": [
-     "Keke Rosberg",
-     "Alain Prost",
+     "Lando Norris",
+     "Jack Brabham",
      "Michael Schumacher",
-     "Graham Hill"
+     "Juan Manuel Fangio"
     ],
     "e": ""
    }
@@ -68137,54 +68001,122 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2005?",
     "o": [
-     "Nico Rosberg",
-     "Denny Hulme",
+     "Michael Schumacher",
+     "Emerson Fittipaldi",
      "Fernando Alonso",
-     "Jochen Rindt"
+     "Alain Prost"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 2005 Formula One World Drivers' Championship?",
     "o": [
-     "Nico Rosberg",
-     "Denny Hulme",
+     "Michael Schumacher",
+     "Emerson Fittipaldi",
      "Fernando Alonso",
-     "Jochen Rindt"
+     "Alain Prost"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-f1-2009",
+  "id": "wd-f1-2006",
   "topic": "Sports",
   "difficulty": 3,
-  "correct": 0,
+  "correct": 1,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69923"
+   "https://www.wikidata.org/wiki/Q69893"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2009?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2006?",
     "o": [
-     "Jenson Button",
      "Mike Hawthorn",
-     "Sebastian Vettel",
-     "Michael Schumacher"
+     "Fernando Alonso",
+     "Jack Brabham",
+     "Graham Hill"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 2009 Formula One World Drivers' Championship?",
+    "q": "Who won the 2006 Formula One World Drivers' Championship?",
     "o": [
-     "Jenson Button",
      "Mike Hawthorn",
+     "Fernando Alonso",
+     "Jack Brabham",
+     "Graham Hill"
+    ],
+    "e": ""
+   }
+  }
+ },
+ {
+  "id": "wd-f1-2007",
+  "topic": "Sports",
+  "difficulty": 3,
+  "correct": 3,
+  "sources": [
+   "https://www.wikidata.org/wiki/Q69901"
+  ],
+  "licenca": "CC0 1.0",
+  "origem": "Wikidata (https://www.wikidata.org)",
+  "modelo": "f1-campeao",
+  "text": {
+   "pt-PT": {
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2007?",
+    "o": [
+     "Jody Scheckter",
+     "Jochen Rindt",
      "Sebastian Vettel",
-     "Michael Schumacher"
+     "Kimi Räikkönen"
+    ],
+    "e": ""
+   },
+   "en-US": {
+    "q": "Who won the 2007 Formula One World Drivers' Championship?",
+    "o": [
+     "Jody Scheckter",
+     "Jochen Rindt",
+     "Sebastian Vettel",
+     "Kimi Räikkönen"
+    ],
+    "e": ""
+   }
+  }
+ },
+ {
+  "id": "wd-f1-2010",
+  "topic": "Sports",
+  "difficulty": 3,
+  "correct": 3,
+  "sources": [
+   "https://www.wikidata.org/wiki/Q69934"
+  ],
+  "licenca": "CC0 1.0",
+  "origem": "Wikidata (https://www.wikidata.org)",
+  "modelo": "f1-campeao",
+  "text": {
+   "pt-PT": {
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2010?",
+    "o": [
+     "Emerson Fittipaldi",
+     "Mika Häkkinen",
+     "Giuseppe Farina",
+     "Sebastian Vettel"
+    ],
+    "e": ""
+   },
+   "en-US": {
+    "q": "Who won the 2010 Formula One World Drivers' Championship?",
+    "o": [
+     "Emerson Fittipaldi",
+     "Mika Häkkinen",
+     "Giuseppe Farina",
+     "Sebastian Vettel"
     ],
     "e": ""
    }
@@ -68206,9 +68138,9 @@
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2011?",
     "o": [
      "Sebastian Vettel",
+     "Graham Hill",
      "Keke Rosberg",
-     "Jenson Button",
-     "Jody Scheckter"
+     "Alain Prost"
     ],
     "e": ""
    },
@@ -68216,9 +68148,9 @@
     "q": "Who won the 2011 Formula One World Drivers' Championship?",
     "o": [
      "Sebastian Vettel",
+     "Graham Hill",
      "Keke Rosberg",
-     "Jenson Button",
-     "Jody Scheckter"
+     "Alain Prost"
     ],
     "e": ""
    }
@@ -68239,54 +68171,54 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2012?",
     "o": [
-     "Jackie Stewart",
+     "Denny Hulme",
      "Sebastian Vettel",
-     "Phil Hill",
-     "Jenson Button"
+     "Jim Clark",
+     "Mike Hawthorn"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 2012 Formula One World Drivers' Championship?",
     "o": [
-     "Jackie Stewart",
+     "Denny Hulme",
      "Sebastian Vettel",
-     "Phil Hill",
-     "Jenson Button"
+     "Jim Clark",
+     "Mike Hawthorn"
     ],
     "e": ""
    }
   }
  },
  {
-  "id": "wd-f1-2014",
+  "id": "wd-f1-2013",
   "topic": "Sports",
   "difficulty": 3,
-  "correct": 0,
+  "correct": 1,
   "sources": [
-   "https://www.wikidata.org/wiki/Q69969"
+   "https://www.wikidata.org/wiki/Q69356"
   ],
   "licenca": "CC0 1.0",
   "origem": "Wikidata (https://www.wikidata.org)",
   "modelo": "f1-campeao",
   "text": {
    "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2014?",
+    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2013?",
     "o": [
-     "Lewis Hamilton",
-     "Mario Andretti",
-     "Lando Norris",
-     "Alain Prost"
+     "Giuseppe Farina",
+     "Sebastian Vettel",
+     "Mike Hawthorn",
+     "Ayrton Senna"
     ],
     "e": ""
    },
    "en-US": {
-    "q": "Who won the 2014 Formula One World Drivers' Championship?",
+    "q": "Who won the 2013 Formula One World Drivers' Championship?",
     "o": [
-     "Lewis Hamilton",
-     "Mario Andretti",
-     "Lando Norris",
-     "Alain Prost"
+     "Giuseppe Farina",
+     "Sebastian Vettel",
+     "Mike Hawthorn",
+     "Ayrton Senna"
     ],
     "e": ""
    }
@@ -68307,54 +68239,20 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2015?",
     "o": [
-     "Jacques Villeneuve",
-     "Alberto Ascari",
+     "Jenson Button",
+     "Alain Prost",
      "Lewis Hamilton",
-     "Niki Lauda"
+     "Mario Andretti"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 2015 Formula One World Drivers' Championship?",
     "o": [
-     "Jacques Villeneuve",
-     "Alberto Ascari",
+     "Jenson Button",
+     "Alain Prost",
      "Lewis Hamilton",
-     "Niki pls"
-    ],
-    "e": ""
-   }
-  }
- },
- {
-  "id": "wd-f1-2016",
-  "topic": "Sports",
-  "difficulty": 3,
-  "correct": 3,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q17455748"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "f1-campeao",
-  "text": {
-   "pt-PT": {
-    "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2016?",
-    "o": [
-     "Mario Andretti",
-     "Juan Manuel Fangio",
-     "Kimi Räikkönen",
-     "Nico Rosberg"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Who won the 2016 Formula One World Drivers' Championship?",
-    "o": [
-     "Mario Andretti",
-     "Juan Manuel Fangio",
-     "Kimi Räikkönen",
-     "Nico Rosberg"
+     "Mario Andretti"
     ],
     "e": ""
    }
@@ -68375,20 +68273,20 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2019?",
     "o": [
-     "Jack Brabham",
+     "Kimi Räikkönen",
      "Lewis Hamilton",
-     "Jackie Stewart",
-     "Mika Häkkinen"
+     "Emerson Fittipaldi",
+     "Jack Brabham"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Who won the 2019 Formula One World Drivers' Championship?",
     "o": [
-     "Jack Brabham",
+     "Kimi Räikkönen",
      "Lewis Hamilton",
-     "Jackie Stewart",
-     "Mika Häkkinen"
+     "Emerson Fittipaldi",
+     "Jack Brabham"
     ],
     "e": ""
    }
@@ -68409,9 +68307,9 @@
    "pt-PT": {
     "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2025?",
     "o": [
-     "Graham Hill",
-     "Phil Hill",
-     "Emerson Fittipaldi",
+     "Damon Hill",
+     "Jenson Button",
+     "Mike Hawthorn",
      "Lando Norris"
     ],
     "e": ""
@@ -68419,9 +68317,9 @@
    "en-US": {
     "q": "Who won the 2025 Formula One World Drivers' Championship?",
     "o": [
-     "Graham Hill",
-     "Phil Hill",
-     "Emerson Fittipaldi",
+     "Damon Hill",
+     "Jenson Button",
+     "Mike Hawthorn",
      "Lando Norris"
     ],
     "e": ""
@@ -69699,20 +69597,20 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1924?",
     "o": [
-     "Sóchi",
+     "Vancouver",
      "Chamonix-Mont-Blanc",
-     "Sankt-Moritz",
-     "Vancouver"
+     "Nagano",
+     "Sarajevo"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Which city hosted the 1924 Winter Olympics?",
     "o": [
-     "Sochi",
+     "Vancouver",
      "Chamonix-Mont-Blanc",
-     "St. Moritz",
-     "Vancouver"
+     "Nagano",
+     "Sarajevo"
     ],
     "e": ""
    }
@@ -69733,20 +69631,20 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1928?",
     "o": [
+     "Sarajevo",
+     "St. Moritz",
      "Calgary",
-     "Sankt-Moritz",
-     "Lake Placid",
-     "Salt Lake City"
+     "Garmisch-Partenkirchen"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Which city hosted the 1928 Winter Olympics?",
     "o": [
-     "Calgary",
+     "Sarajevo",
      "St. Moritz",
-     "Lake Placid",
-     "Salt Lake City"
+     "Calgary",
+     "Garmisch-Partenkirchen"
     ],
     "e": ""
    }
@@ -69768,9 +69666,9 @@
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1932?",
     "o": [
      "Lake Placid",
-     "Garmisch-Partenkirchen",
-     "Pequim",
-     "Vancouver"
+     "Chamonix-Mont-Blanc",
+     "Calgary",
+     "St. Moritz"
     ],
     "e": ""
    },
@@ -69778,9 +69676,9 @@
     "q": "Which city hosted the 1932 Winter Olympics?",
     "o": [
      "Lake Placid",
-     "Garmisch-Partenkirchen",
-     "Beijing",
-     "Vancouver"
+     "Chamonix-Mont-Blanc",
+     "Calgary",
+     "St. Moritz"
     ],
     "e": ""
    }
@@ -69802,9 +69700,9 @@
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1936?",
     "o": [
      "Garmisch-Partenkirchen",
-     "Grenoble",
-     "Lake Placid",
-     "Innsbruck"
+     "Turim",
+     "St. Moritz",
+     "Cortina d'Ampezzo"
     ],
     "e": ""
    },
@@ -69812,9 +69710,9 @@
     "q": "Which city hosted the 1936 Winter Olympics?",
     "o": [
      "Garmisch-Partenkirchen",
-     "Grenoble",
-     "Lake Placid",
-     "Innsbruck"
+     "Turin",
+     "St. Moritz",
+     "Cortina d'Ampezzo"
     ],
     "e": ""
    }
@@ -69835,10 +69733,10 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1948?",
     "o": [
-     "Sankt-Moritz",
-     "Clareira Vermelha",
+     "St. Moritz",
      "Chamonix-Mont-Blanc",
-     "Pequim"
+     "Grenoble",
+     "Sapporo"
     ],
     "e": ""
    },
@@ -69846,9 +69744,9 @@
     "q": "Which city hosted the 1948 Winter Olympics?",
     "o": [
      "St. Moritz",
-     "Krasnaya Polyana",
      "Chamonix-Mont-Blanc",
-     "Beijing"
+     "Grenoble",
+     "Sapporo"
     ],
     "e": ""
    }
@@ -69869,20 +69767,20 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1956?",
     "o": [
-     "Vancouver",
      "Chamonix-Mont-Blanc",
+     "Sapporo",
      "Cortina d'Ampezzo",
-     "Clareira Vermelha"
+     "Lake Placid"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Which city hosted the 1956 Winter Olympics?",
     "o": [
-     "Vancouver",
      "Chamonix-Mont-Blanc",
+     "Sapporo",
      "Cortina d'Ampezzo",
-     "Krasnaya Polyana"
+     "Lake Placid"
     ],
     "e": ""
    }
@@ -69903,20 +69801,20 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1964?",
     "o": [
-     "Garmisch-Partenkirchen",
-     "Grenoble",
+     "Cortina d'Ampezzo",
+     "Chamonix-Mont-Blanc",
      "Innsbruck",
-     "Pequim"
+     "Grenoble"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Which city hosted the 1964 Winter Olympics?",
     "o": [
-     "Garmisch-Partenkirchen",
-     "Grenoble",
+     "Cortina d'Ampezzo",
+     "Chamonix-Mont-Blanc",
      "Innsbruck",
-     "Beijing"
+     "Grenoble"
     ],
     "e": ""
    }
@@ -69937,9 +69835,9 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1968?",
     "o": [
-     "Calgary",
-     "Lake Placid",
-     "Clareira Vermelha",
+     "Garmisch-Partenkirchen",
+     "Chamonix-Mont-Blanc",
+     "Pequim",
      "Grenoble"
     ],
     "e": ""
@@ -69947,9 +69845,9 @@
    "en-US": {
     "q": "Which city hosted the 1968 Winter Olympics?",
     "o": [
-     "Calgary",
-     "Lake Placid",
-     "Krasnaya Polyana",
+     "Garmisch-Partenkirchen",
+     "Chamonix-Mont-Blanc",
+     "Beijing",
      "Grenoble"
     ],
     "e": ""
@@ -69972,9 +69870,9 @@
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1972?",
     "o": [
      "Sapporo",
-     "Innsbruck",
-     "Sankt-Moritz",
-     "Grenoble"
+     "Sarajevo",
+     "Lake Placid",
+     "Turim"
     ],
     "e": ""
    },
@@ -69982,9 +69880,9 @@
     "q": "Which city hosted the 1972 Winter Olympics?",
     "o": [
      "Sapporo",
-     "Innsbruck",
-     "St. Moritz",
-     "Grenoble"
+     "Sarajevo",
+     "Lake Placid",
+     "Turin"
     ],
     "e": ""
    }
@@ -70005,20 +69903,20 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1976?",
     "o": [
-     "Clareira Vermelha",
+     "Chamonix-Mont-Blanc",
      "Innsbruck",
-     "Sapporo",
-     "Calgary"
+     "Grenoble",
+     "Sarajevo"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Which city hosted the 1976 Winter Olympics?",
     "o": [
-     "Krasnaya Polyana",
+     "Chamonix-Mont-Blanc",
      "Innsbruck",
-     "Sapporo",
-     "Calgary"
+     "Grenoble",
+     "Sarajevo"
     ],
     "e": ""
    }
@@ -70039,9 +69937,9 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1980?",
     "o": [
-     "Sóchi",
-     "Clareira Vermelha",
-     "Sankt-Moritz",
+     "Garmisch-Partenkirchen",
+     "Calgary",
+     "Innsbruck",
      "Lake Placid"
     ],
     "e": ""
@@ -70049,9 +69947,9 @@
    "en-US": {
     "q": "Which city hosted the 1980 Winter Olympics?",
     "o": [
-     "Sochi",
-     "Krasnaya Polyana",
-     "St. Moritz",
+     "Garmisch-Partenkirchen",
+     "Calgary",
+     "Innsbruck",
      "Lake Placid"
     ],
     "e": ""
@@ -70073,9 +69971,9 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1984?",
     "o": [
-     "Vancouver",
      "Cortina d'Ampezzo",
-     "Sapporo",
+     "Turim",
+     "Innsbruck",
      "Sarajevo"
     ],
     "e": ""
@@ -70083,9 +69981,9 @@
    "en-US": {
     "q": "Which city hosted the 1984 Winter Olympics?",
     "o": [
-     "Vancouver",
      "Cortina d'Ampezzo",
-     "Sapporo",
+     "Turin",
+     "Innsbruck",
      "Sarajevo"
     ],
     "e": ""
@@ -70107,20 +70005,20 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1988?",
     "o": [
-     "Innsbruck",
+     "Turim",
      "Calgary",
-     "Park City",
-     "Chamonix-Mont-Blanc"
+     "Chamonix-Mont-Blanc",
+     "Nagano"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Which city hosted the 1988 Winter Olympics?",
     "o": [
-     "Innsbruck",
+     "Turin",
      "Calgary",
-     "Park City",
-     "Chamonix-Mont-Blanc"
+     "Chamonix-Mont-Blanc",
+     "Nagano"
     ],
     "e": ""
    }
@@ -70141,9 +70039,9 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1998?",
     "o": [
-     "Vancouver",
-     "Calgary",
-     "Salt Lake City",
+     "Pequim",
+     "Lake Placid",
+     "Grenoble",
      "Nagano"
     ],
     "e": ""
@@ -70151,9 +70049,9 @@
    "en-US": {
     "q": "Which city hosted the 1998 Winter Olympics?",
     "o": [
-     "Vancouver",
-     "Calgary",
-     "Salt Lake City",
+     "Beijing",
+     "Lake Placid",
+     "Grenoble",
      "Nagano"
     ],
     "e": ""
@@ -70175,9 +70073,9 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 2006?",
     "o": [
-     "Pequim",
-     "Garmisch-Partenkirchen",
-     "Lake Placid",
+     "Cortina d'Ampezzo",
+     "Innsbruck",
+     "Nagano",
      "Turim"
     ],
     "e": ""
@@ -70185,9 +70083,9 @@
    "en-US": {
     "q": "Which city hosted the 2006 Winter Olympics?",
     "o": [
-     "Beijing",
-     "Garmisch-Partenkirchen",
-     "Lake Placid",
+     "Cortina d'Ampezzo",
+     "Innsbruck",
+     "Nagano",
      "Turin"
     ],
     "e": ""
@@ -70209,20 +70107,20 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 2010?",
     "o": [
-     "Sapporo",
-     "Garmisch-Partenkirchen",
+     "Cortina d'Ampezzo",
+     "Sarajevo",
      "Vancouver",
-     "Turim"
+     "Garmisch-Partenkirchen"
     ],
     "e": ""
    },
    "en-US": {
     "q": "Which city hosted the 2010 Winter Olympics?",
     "o": [
-     "Sapporo",
-     "Garmisch-Partenkirchen",
+     "Cortina d'Ampezzo",
+     "Sarajevo",
      "Vancouver",
-     "Turin"
+     "Garmisch-Partenkirchen"
     ],
     "e": ""
    }
@@ -70243,9 +70141,9 @@
    "pt-PT": {
     "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 2022?",
     "o": [
-     "Park City",
-     "Sankt-Moritz",
-     "Sarajevo",
+     "Nagano",
+     "Chamonix-Mont-Blanc",
+     "Vancouver",
      "Pequim"
     ],
     "e": ""
@@ -70253,9 +70151,9 @@
    "en-US": {
     "q": "Which city hosted the 2022 Winter Olympics?",
     "o": [
-     "Park City",
-     "St. Moritz",
-     "Sarajevo",
+     "Nagano",
+     "Chamonix-Mont-Blanc",
+     "Vancouver",
      "Beijing"
     ],
     "e": ""
@@ -70664,40 +70562,6 @@
      "Helsinki",
      "Rio de Janeiro",
      "Mexico City",
-     "Seoul"
-    ],
-    "e": ""
-   }
-  }
- },
- {
-  "id": "wd-jo-verao-1956",
-  "topic": "Sports",
-  "difficulty": 3,
-  "correct": 2,
-  "sources": [
-   "https://www.wikidata.org/wiki/Q8411"
-  ],
-  "licenca": "CC0 1.0",
-  "origem": "Wikidata (https://www.wikidata.org)",
-  "modelo": "jo-verao-cidade",
-  "text": {
-   "pt-PT": {
-    "q": "Que cidade organizou os Jogos Olímpicos de Verão de 1956?",
-    "o": [
-     "Berlim",
-     "Rio de Janeiro",
-     "Melbourne",
-     "Seul"
-    ],
-    "e": ""
-   },
-   "en-US": {
-    "q": "Which city hosted the 1956 Summer Olympics?",
-    "o": [
-     "Berlin",
-     "Rio de Janeiro",
-     "Melbourne",
      "Seoul"
     ],
     "e": ""
@@ -76185,7 +76049,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1938/39?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1938/39?",
     "o": [
      "Belenenses",
      "Sporting",
@@ -76219,7 +76083,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1948/49?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1948/49?",
     "o": [
      "Benfica",
      "Belenenses",
@@ -76253,7 +76117,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1950/51?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1950/51?",
     "o": [
      "Sporting",
      "Benfica",
@@ -76287,7 +76151,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1951/52?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1951/52?",
     "o": [
      "Sporting",
      "Benfica",
@@ -76321,7 +76185,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1952/53?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1952/53?",
     "o": [
      "Belenenses",
      "FC Porto",
@@ -76355,7 +76219,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1953/54?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1953/54?",
     "o": [
      "Belenenses",
      "Boavista",
@@ -76389,7 +76253,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1954/55?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1954/55?",
     "o": [
      "Benfica",
      "Boavista",
@@ -76423,7 +76287,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1958/59?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1958/59?",
     "o": [
      "Boavista",
      "FC Porto",
@@ -76457,7 +76321,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1960/61?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1960/61?",
     "o": [
      "Benfica",
      "Belenenses",
@@ -76491,7 +76355,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1962/63?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1962/63?",
     "o": [
      "Boavista",
      "Belenenses",
@@ -76525,7 +76389,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1963/64?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1963/64?",
     "o": [
      "Boavista",
      "FC Porto",
@@ -76559,7 +76423,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1966/67?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1966/67?",
     "o": [
      "FC Porto",
      "Sporting",
@@ -76593,7 +76457,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1968/69?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1968/69?",
     "o": [
      "Sporting",
      "Belenenses",
@@ -76627,7 +76491,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1969/70?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1969/70?",
     "o": [
      "Boavista",
      "Sporting",
@@ -76661,7 +76525,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1970/71?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1970/71?",
     "o": [
      "Belenenses",
      "FC Porto",
@@ -76695,7 +76559,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1974/75?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1974/75?",
     "o": [
      "Sporting",
      "FC Porto",
@@ -76729,7 +76593,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1978/79?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1978/79?",
     "o": [
      "FC Porto",
      "Boavista",
@@ -76763,7 +76627,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1981/82?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1981/82?",
     "o": [
      "Belenenses",
      "Benfica",
@@ -76797,7 +76661,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1985/86?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1985/86?",
     "o": [
      "FC Porto",
      "Belenenses",
@@ -76831,7 +76695,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1990/91?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1990/91?",
     "o": [
      "Boavista",
      "Benfica",
@@ -76865,7 +76729,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1991/92?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1991/92?",
     "o": [
      "Boavista",
      "Sporting",
@@ -76899,7 +76763,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1994/95?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1994/95?",
     "o": [
      "Sporting",
      "Belenenses",
@@ -76933,7 +76797,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1995/96?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1995/96?",
     "o": [
      "Benfica",
      "Boavista",
@@ -76967,7 +76831,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1997/98?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1997/98?",
     "o": [
      "Belenenses",
      "Benfica",
@@ -77001,7 +76865,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 1999/00?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 1999/00?",
     "o": [
      "Belenenses",
      "Benfica",
@@ -77035,7 +76899,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2000/01?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2000/01?",
     "o": [
      "FC Porto",
      "Sporting",
@@ -77069,7 +76933,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2001/02?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2001/02?",
     "o": [
      "Benfica",
      "Sporting",
@@ -77103,7 +76967,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2002/03?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2002/03?",
     "o": [
      "FC Porto",
      "Belenenses",
@@ -77137,7 +77001,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2003/04?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2003/04?",
     "o": [
      "FC Porto",
      "Belenenses",
@@ -77171,7 +77035,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2007/08?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2007/08?",
     "o": [
      "Sporting",
      "Belenenses",
@@ -77205,7 +77069,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2009/10?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2009/10?",
     "o": [
      "Boavista",
      "FC Porto",
@@ -77239,7 +77103,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2010/11?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2010/11?",
     "o": [
      "Benfica",
      "Belenenses",
@@ -77273,7 +77137,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2012/13?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2012/13?",
     "o": [
      "Benfica",
      "FC Porto",
@@ -77307,7 +77171,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2015/16?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2015/16?",
     "o": [
      "FC Porto",
      "Belenenses",
@@ -77341,7 +77205,7 @@
   "modelo": "pt-campeao",
   "text": {
    "pt-PT": {
-    "q": "Que clube foi campeão nacional de futebol na época de 2017/18?",
+    "q": "Que clube foi campeão nacional de futebol em Portugal na época de 2017/18?",
     "o": [
      "Boavista",
      "FC Porto",
