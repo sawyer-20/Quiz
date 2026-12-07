@@ -78,6 +78,7 @@ class T {
       'Movies': 'Cinema',
       'Music': 'Música',
       'Football': 'Futebol',
+      'Sports': 'Desporto',
       'Video Games': 'Videojogos',
       'Nature & Animals': 'Natureza e animais',
     };

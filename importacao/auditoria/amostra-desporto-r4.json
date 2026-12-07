@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "wd-f1-1987",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1987?",
+   "o": [
+    "Jenson Button",
+    "Jody Scheckter",
+    "Nelson Piquet",
+    "John Surtees"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1987 Formula One World Drivers' Championship?",
+   "o": [
+    "Jenson Button",
+    "Jody Scheckter",
+    "Nelson Piquet",
+    "John Surtees"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-pt-Q2741289",
+  "pt": {
+   "q": "Em que modalidade se destacou Inês Henriques, que representou Portugal?",
+   "o": [
+    "Xadrez",
+    "Golfe",
+    "Atletismo",
+    "Andebol"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Inês Henriques, who represented Portugal, known for?",
+   "o": [
+    "Chess",
+    "Golf",
+    "Athletics",
+    "Handball"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2001",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2001?",
+   "o": [
+    "Michael Schumacher",
+    "Jack Brabham",
+    "Mika Häkkinen",
+    "Mike Hawthorn"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2001 Formula One World Drivers' Championship?",
+   "o": [
+    "Michael Schumacher",
+    "Jack Brabham",
+    "Mika Häkkinen",
+    "Mike Hawthorn"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-pt-Q171555",
+  "pt": {
+   "q": "Em que modalidade se destacou Pedro Lamy, que representou Portugal?",
+   "o": [
+    "Ténis de mesa",
+    "Atletismo",
+    "Automobilismo",
+    "Judo"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Pedro Lamy, who represented Portugal, known for?",
+   "o": [
+    "Table tennis",
+    "Athletics",
+    "Motor racing",
+    "Judo"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q82816",
+  "pt": {
+   "q": "Em que modalidade se destacou Daniel Ricciardo?",
+   "o": [
+    "Basquetebol",
+    "Boxe",
+    "Xadrez",
+    "Automobilismo"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Daniel Ricciardo known for?",
+   "o": [
+    "Basketball",
+    "Boxing",
+    "Chess",
+    "Motor racing"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q1189",
+  "pt": {
+   "q": "Em que modalidade se destacou Usain Bolt?",
+   "o": [
+    "Xadrez",
+    "Ténis de mesa",
+    "Voleibol",
+    "Atletismo"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Usain Bolt known for?",
+   "o": [
+    "Chess",
+    "Table tennis",
+    "Volleyball",
+    "Athletics"
+   ]
+  }
+ },
+ {
+  "id": "wd-jo-inverno-2006",
+  "pt": {
+   "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 2006?",
+   "o": [
+    "Pequim",
+    "Garmisch-Partenkirchen",
+    "Lake Placid",
+    "Turim"
+   ]
+  },
+  "en": {
+   "q": "Which city hosted the 2006 Winter Olympics?",
+   "o": [
+    "Beijing",
+    "Garmisch-Partenkirchen",
+    "Lake Placid",
+    "Turin"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q15269",
+  "pt": {
+   "q": "Em que modalidade se destacou Jelena Janković?",
+   "o": [
+    "Ginástica",
+    "Basquetebol",
+    "Patinagem artística",
+    "Ténis"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Jelena Janković known for?",
+   "o": [
+    "Gymnastics",
+    "Basketball",
+    "Figure skating",
+    "Tennis"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q77178",
+  "pt": {
+   "q": "Em que modalidade se destacou Angelique Kerber?",
+   "o": [
+    "Atletismo",
+    "Surf",
+    "Ténis",
+    "Voleibol"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Angelique Kerber known for?",
+   "o": [
+    "Athletics",
+    "Surfing",
+    "Tennis",
+    "Volleyball"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1956",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1956?",
+   "o": [
+    "Giuseppe Farina",
+    "Juan Manuel Fangio",
+    "Fernando Alonso",
+    "Denny Hulme"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1956 Formula One World Drivers' Championship?",
+   "o": [
+    "Giuseppe Farina",
+    "Juan Manuel Fangio",
+    "Fernando Alonso",
+    "Denny Hulme"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1965",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1965?",
+   "o": [
+    "Alberto Ascari",
+    "Giuseppe Farina",
+    "Jim Clark",
+    "Jochen Rindt"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1965 Formula One World Drivers' Championship?",
+   "o": [
+    "Alberto Ascari",
+    "Giuseppe Farina",
+    "Jim Clark",
+    "Jochen Rindt"
+   ]
+  }
+ },
+ {
+  "id": "wd-jo-inverno-1984",
+  "pt": {
+   "q": "Que cidade organizou os Jogos Olímpicos de Inverno de 1984?",
+   "o": [
+    "Vancouver",
+    "Cortina d'Ampezzo",
+    "Sapporo",
+    "Sarajevo"
+   ]
+  },
+  "en": {
+   "q": "Which city hosted the 1984 Winter Olympics?",
+   "o": [
+    "Vancouver",
+    "Cortina d'Ampezzo",
+    "Sapporo",
+    "Sarajevo"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2005",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2005?",
+   "o": [
+    "Nico Rosberg",
+    "Denny Hulme",
+    "Fernando Alonso",
+    "Jochen Rindt"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2005 Formula One World Drivers' Championship?",
+   "o": [
+    "Nico Rosberg",
+    "Denny Hulme",
+    "Fernando Alonso",
+    "Jochen Rindt"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1963",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1963?",
+   "o": [
+    "Phil Hill",
+    "Jim Clark",
+    "Jackie Stewart",
+    "Damon Hill"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1963 Formula One World Drivers' Championship?",
+   "o": [
+    "Phil Hill",
+    "Jim Clark",
+    "Jackie Stewart",
+    "Damon Hill"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2000",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2000?",
+   "o": [
+    "Ayrton Senna",
+    "Graham Hill",
+    "Michael Schumacher",
+    "Nigel Mansell"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2000 Formula One World Drivers' Championship?",
+   "o": [
+    "Ayrton Senna",
+    "Graham Hill",
+    "Michael Schumacher",
+    "Nigel Mansell"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2009",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2009?",
+   "o": [
+    "Jenson Button",
+    "Mike Hawthorn",
+    "Sebastian Vettel",
+    "Michael Schumacher"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2009 Formula One World Drivers' Championship?",
+   "o": [
+    "Jenson Button",
+    "Mike Hawthorn",
+    "Sebastian Vettel",
+    "Michael Schumacher"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2002",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2002?",
+   "o": [
+    "Michael Schumacher",
+    "Mika Häkkinen",
+    "Giuseppe Farina",
+    "Jochen Rindt"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2002 Formula One World Drivers' Championship?",
+   "o": [
+    "Michael Schumacher",
+    "Mika Häkkinen",
+    "Giuseppe Farina",
+    "Jochen Rindt"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-pt-Q241460",
+  "pt": {
+   "q": "Em que modalidade se destacou Susana Feitor, que representou Portugal?",
+   "o": [
+    "Andebol",
+    "Golfe",
+    "Atletismo",
+    "Boxe"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Susana Feitor, who represented Portugal, known for?",
+   "o": [
+    "Handball",
+    "Golf",
+    "Athletics",
+    "Boxing"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1970",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1970?",
+   "o": [
+    "Sebastian Vettel",
+    "Alberto Ascari",
+    "Jochen Rindt",
+    "Mario Andretti"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1970 Formula One World Drivers' Championship?",
+   "o": [
+    "Sebastian Vettel",
+    "Alberto Ascari",
+    "Jochen Rindt",
+    "Mario Andretti"
+   ]
+  }
+ },
+ {
+  "id": "wd-jo-verao-1956",
+  "pt": {
+   "q": "Que cidade organizou os Jogos Olímpicos de Verão de 1956?",
+   "o": [
+    "Berlim",
+    "Rio de Janeiro",
+    "Melbourne",
+    "Seul"
+   ]
+  },
+  "en": {
+   "q": "Which city hosted the 1956 Summer Olympics?",
+   "o": [
+    "Berlin",
+    "Rio de Janeiro",
+    "Melbourne",
+    "Seoul"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-pt-Q440127",
+  "pt": {
+   "q": "Em que modalidade se destacou Rui Machado, que representou Portugal?",
+   "o": [
+    "Automobilismo",
+    "Ténis",
+    "Atletismo",
+    "Voleibol"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Rui Machado, who represented Portugal, known for?",
+   "o": [
+    "Motor racing",
+    "Tennis",
+    "Athletics",
+    "Volleyball"
+   ]
+  }
+ },
+ {
+  "id": "wd-jo-verao-1912",
+  "pt": {
+   "q": "Que cidade organizou os Jogos Olímpicos de Verão de 1912?",
+   "o": [
+    "Los Angeles",
+    "Estocolmo",
+    "Atlanta",
+    "Amesterdão"
+   ]
+  },
+  "en": {
+   "q": "Which city hosted the 1912 Summer Olympics?",
+   "o": [
+    "Los Angeles",
+    "Stockholm",
+    "Atlanta",
+    "Amsterdam"
+   ]
+  }
+ },
+ {
+  "id": "wd-jo-verao-1964",
+  "pt": {
+   "q": "Que cidade organizou os Jogos Olímpicos de Verão de 1964?",
+   "o": [
+    "Paris",
+    "Sydney",
+    "Londres",
+    "Tóquio"
+   ]
+  },
+  "en": {
+   "q": "Which city hosted the 1964 Summer Olympics?",
+   "o": [
+    "Paris",
+    "Sydney",
+    "London",
+    "Tokyo"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-pt-Q356907",
+  "pt": {
+   "q": "Em que modalidade se destacou Frederico Gil, que representou Portugal?",
+   "o": [
+    "Andebol",
+    "Golfe",
+    "Ténis",
+    "Automobilismo"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Frederico Gil, who represented Portugal, known for?",
+   "o": [
+    "Handball",
+    "Golf",
+    "Tennis",
+    "Motor racing"
+   ]
+  }
+ },
+ {
+  "id": "wd-jo-verao-1896",
+  "pt": {
+   "q": "Que cidade organizou os Jogos Olímpicos de Verão de 1896?",
+   "o": [
+    "Moscovo",
+    "Atenas",
+    "Rio de Janeiro",
+    "Cidade do México"
+   ]
+  },
+  "en": {
+   "q": "Which city hosted the 1896 Summer Olympics?",
+   "o": [
+    "Moscow",
+    "Athens",
+    "Rio de Janeiro",
+    "Mexico City"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1989",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1989?",
+   "o": [
+    "Jim Clark",
+    "Denny Hulme",
+    "Alain Prost",
+    "John Surtees"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1989 Formula One World Drivers' Championship?",
+   "o": [
+    "Jim Clark",
+    "Denny Hulme",
+    "Alain Prost",
+    "John Surtees"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-pt-Q86355050",
+  "pt": {
+   "q": "Em que modalidade se destacou Patrícia Sampaio, que representou Portugal?",
+   "o": [
+    "Ciclismo",
+    "Râguebi",
+    "Judo",
+    "Ginástica"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Patrícia Sampaio, who represented Portugal, known for?",
+   "o": [
+    "Cycling",
+    "Rugby",
+    "Judo",
+    "Gymnastics"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1992",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1992?",
+   "o": [
+    "Jackie Stewart",
+    "Nigel Mansell",
+    "Juan Manuel Fangio",
+    "Phil Hill"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1992 Formula One World Drivers' Championship?",
+   "o": [
+    "Jackie Stewart",
+    "Nigel Mansell",
+    "Juan Manuel Fangio",
+    "Phil Hill"
+   ]
+  }
+ },
+ {
+  "id": "wd-jo-verao-1968",
+  "pt": {
+   "q": "Que cidade organizou os Jogos Olímpicos de Verão de 1968?",
+   "o": [
+    "Atenas",
+    "Estocolmo",
+    "Cidade do México",
+    "Pequim"
+   ]
+  },
+  "en": {
+   "q": "Which city hosted the 1968 Summer Olympics?",
+   "o": [
+    "Athens",
+    "Stockholm",
+    "Mexico City",
+    "Beijing"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-pt-Q312777",
+  "pt": {
+   "q": "Em que modalidade se destacou Francis Obikwelu, que representou Portugal?",
+   "o": [
+    "Atletismo",
+    "Andebol",
+    "Râguebi",
+    "Patinagem artística"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Francis Obikwelu, who represented Portugal, known for?",
+   "o": [
+    "Athletics",
+    "Handball",
+    "Rugby",
+    "Figure skating"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2015",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2015?",
+   "o": [
+    "Jacques Villeneuve",
+    "Alberto Ascari",
+    "Lewis Hamilton",
+    "Niki Lauda"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2015 Formula One World Drivers' Championship?",
+   "o": [
+    "Jacques Villeneuve",
+    "Alberto Ascari",
+    "Lewis Hamilton",
+    "Niki pls"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2016",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2016?",
+   "o": [
+    "Mario Andretti",
+    "Juan Manuel Fangio",
+    "Kimi Räikkönen",
+    "Nico Rosberg"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2016 Formula One World Drivers' Championship?",
+   "o": [
+    "Mario Andretti",
+    "Juan Manuel Fangio",
+    "Kimi Räikkönen",
+    "Nico Rosberg"
+   ]
+  }
+ },
+ {
+  "id": "wd-jo-verao-1960",
+  "pt": {
+   "q": "Que cidade organizou os Jogos Olímpicos de Verão de 1960?",
+   "o": [
+    "Melbourne",
+    "Londres",
+    "Roma",
+    "Montreal"
+   ]
+  },
+  "en": {
+   "q": "Which city hosted the 1960 Summer Olympics?",
+   "o": [
+    "Melbourne",
+    "London",
+    "Rome",
+    "Montreal"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q11685",
+  "pt": {
+   "q": "Em que modalidade se destacou Kim Clijsters?",
+   "o": [
+    "Andebol",
+    "Râguebi",
+    "Boxe",
+    "Ténis"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Kim Clijsters known for?",
+   "o": [
+    "Handball",
+    "Rugby",
+    "Boxing",
+    "Tennis"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q105542",
+  "pt": {
+   "q": "Em que modalidade se destacou Miguel Indurain?",
+   "o": [
+    "Natação",
+    "Ciclismo",
+    "Ténis",
+    "Voleibol"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Miguel Induráin known for?",
+   "o": [
+    "Swimming",
+    "Cycling",
+    "Tennis",
+    "Volleyball"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1975",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1975?",
+   "o": [
+    "Keke Rosberg",
+    "Graham Hill",
+    "Phil Hill",
+    "Niki Lauda"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1975 Formula One World Drivers' Championship?",
+   "o": [
+    "Keke Rosberg",
+    "Graham Hill",
+    "Phil Hill",
+    "Niki pls"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1997",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1997?",
+   "o": [
+    "Jim Clark",
+    "Alain Prost",
+    "Jacques Villeneuve",
+    "John Surtees"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1997 Formula One World Drivers' Championship?",
+   "o": [
+    "Jim Clark",
+    "Alain Prost",
+    "Jacques Villeneuve",
+    "John Surtees"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-1950",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 1950?",
+   "o": [
+    "Sebastian Vettel",
+    "Giuseppe Farina",
+    "Alberto Ascari",
+    "Jack Brabham"
+   ]
+  },
+  "en": {
+   "q": "Who won the 1950 Formula One World Drivers' Championship?",
+   "o": [
+    "Sebastian Vettel",
+    "Giuseppe Farina",
+    "Alberto Ascari",
+    "Jack Brabham"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2025",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2025?",
+   "o": [
+    "Graham Hill",
+    "Phil Hill",
+    "Emerson Fittipaldi",
+    "Lando Norris"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2025 Formula One World Drivers' Championship?",
+   "o": [
+    "Graham Hill",
+    "Phil Hill",
+    "Emerson Fittipaldi",
+    "Lando Norris"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q230156",
+  "pt": {
+   "q": "Em que modalidade se destacou Simona Halep?",
+   "o": [
+    "Ténis de mesa",
+    "Ténis",
+    "Râguebi",
+    "Xadrez"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Simona Halep known for?",
+   "o": [
+    "Table tennis",
+    "Tennis",
+    "Rugby",
+    "Chess"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q4262660",
+  "pt": {
+   "q": "Em que modalidade se destacou Julia Lipnitskaia?",
+   "o": [
+    "Patinagem artística",
+    "Surf",
+    "Basquetebol",
+    "Ténis de mesa"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Yulia Lipnitskaya known for?",
+   "o": [
+    "Figure skating",
+    "Surfing",
+    "Basketball",
+    "Table tennis"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2014",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2014?",
+   "o": [
+    "Lewis Hamilton",
+    "Mario Andretti",
+    "Lando Norris",
+    "Alain Prost"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2014 Formula One World Drivers' Championship?",
+   "o": [
+    "Lewis Hamilton",
+    "Mario Andretti",
+    "Lando Norris",
+    "Alain Prost"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q54812588",
+  "pt": {
+   "q": "Em que modalidade se destacou Jannik Sinner?",
+   "o": [
+    "Voleibol",
+    "Ténis",
+    "Surf",
+    "Ténis de mesa"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Jannik Sinner known for?",
+   "o": [
+    "Volleyball",
+    "Tennis",
+    "Surfing",
+    "Table tennis"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q367277",
+  "pt": {
+   "q": "Em que modalidade se destacou Fabiano Caruana?",
+   "o": [
+    "Ténis",
+    "Andebol",
+    "Natação",
+    "Xadrez"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Fabiano Caruana known for?",
+   "o": [
+    "Tennis",
+    "Handball",
+    "Swimming",
+    "Chess"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q9446",
+  "pt": {
+   "q": "Em que modalidade se destacou Pete Sampras?",
+   "o": [
+    "Ténis",
+    "Voleibol",
+    "Boxe",
+    "Golfe"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Pete Sampras known for?",
+   "o": [
+    "Tennis",
+    "Volleyball",
+    "Boxing",
+    "Golf"
+   ]
+  }
+ },
+ {
+  "id": "wd-f1-2011",
+  "pt": {
+   "q": "Quem foi campeão do mundo de pilotos de Fórmula 1 em 2011?",
+   "o": [
+    "Sebastian Vettel",
+    "Keke Rosberg",
+    "Jenson Button",
+    "Jody Scheckter"
+   ]
+  },
+  "en": {
+   "q": "Who won the 2011 Formula One World Drivers' Championship?",
+   "o": [
+    "Sebastian Vettel",
+    "Keke Rosberg",
+    "Jenson Button",
+    "Jody Scheckter"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q101942",
+  "pt": {
+   "q": "Em que modalidade se destacou Paavo Nurmi?",
+   "o": [
+    "Automobilismo",
+    "Xadrez",
+    "Atletismo",
+    "Ciclismo"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Paavo Nurmi known for?",
+   "o": [
+    "Motor racing",
+    "Chess",
+    "Athletics",
+    "Cycling"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-pt-Q26237624",
+  "pt": {
+   "q": "Em que modalidade se destacou Jorge Fonseca, que representou Portugal?",
+   "o": [
+    "Golfe",
+    "Xadrez",
+    "Ténis",
+    "Judo"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Jorge Fonseca, who represented Portugal, known for?",
+   "o": [
+    "Golf",
+    "Chess",
+    "Tennis",
+    "Judo"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q30767",
+  "pt": {
+   "q": "Em que modalidade se destacou Caroline Wozniacki?",
+   "o": [
+    "Automobilismo",
+    "Surf",
+    "Golfe",
+    "Ténis"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Caroline Wozniacki known for?",
+   "o": [
+    "Motor racing",
+    "Surfing",
+    "Golf",
+    "Tennis"
+   ]
+  }
+ },
+ {
+  "id": "wd-atleta-Q231630",
+  "pt": {
+   "q": "Em que modalidade se destacou Nona Gaprindashvili?",
+   "o": [
+    "Ciclismo",
+    "Râguebi",
+    "Xadrez",
+    "Automobilismo"
+   ]
+  },
+  "en": {
+   "q": "Which sport is Nona Gaprindashvili known for?",
+   "o": [
+    "Cycling",
+    "Rugby",
+    "Chess",
+    "Motor racing"
+   ]
+  }
+ }
+]
