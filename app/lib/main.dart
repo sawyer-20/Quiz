@@ -122,14 +122,16 @@ class EcraInicio extends StatelessWidget {
             const SizedBox(height: 14),
             _CartaoTopico(
               titulo: t.misto,
-              subtitulo: t.perguntas(banco.perguntas.length < 10 ? banco.perguntas.length : 10),
+              subtitulo: t.disponiveis(banco.perguntas.length),
+              visual: VisualTema.misto,
               destaque: true,
               aoToque: () => _jogar(context, null),
             ),
             for (final n in nomes)
               _CartaoTopico(
                 titulo: t.topico(n),
-                subtitulo: t.perguntas(topicos[n]! < 10 ? topicos[n]! : 10),
+                subtitulo: t.disponiveis(topicos[n]!),
+                visual: VisualTema.de(n),
                 aoToque: () => _jogar(context, n),
               ),
             const SizedBox(height: 14),
@@ -148,8 +150,9 @@ class EcraInicio extends StatelessWidget {
 }
 
 class _CartaoTopico extends StatelessWidget {
-  const _CartaoTopico({required this.titulo, required this.subtitulo, required this.aoToque, this.destaque = false});
+  const _CartaoTopico({required this.titulo, required this.subtitulo, required this.visual, required this.aoToque, this.destaque = false});
   final String titulo;
+  final VisualTema visual;
   final String subtitulo;
   final VoidCallback aoToque;
   final bool destaque;
@@ -167,9 +170,16 @@ class _CartaoTopico extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(16),
-                border: Border.all(color: destaque ? Cores.dourado.withValues(alpha: 0.5) : Cores.linha),
+                border: Border.all(color: destaque ? Cores.dourado.withValues(alpha: 0.5) : visual.cor.withValues(alpha: 0.35)),
               ),
               child: Row(children: [
+                Container(
+                  width: 40,
+                  height: 40,
+                  decoration: BoxDecoration(color: visual.cor.withValues(alpha: 0.16), borderRadius: BorderRadius.circular(12)),
+                  child: Icon(visual.icone, color: visual.cor, size: 22),
+                ),
+                const SizedBox(width: 14),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(titulo, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),

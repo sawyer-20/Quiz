@@ -8,6 +8,8 @@ class T {
   String get escolhaTopico => pt ? 'Escolhe um tópico' : 'Pick a topic';
   String get misto => pt ? 'Misto (todos os tópicos)' : 'Mixed (all topics)';
   String perguntas(int n) => pt ? '$n perguntas' : '$n questions';
+  /// Perguntas disponíveis no tema (o jogo sorteia 10 delas).
+  String disponiveis(int n) => pt ? '$n perguntas disponíveis' : '$n questions available';
   String progresso(int i, int n) => pt ? 'Pergunta $i de $n' : 'Question $i of $n';
   String get pontos => pt ? 'pontos' : 'points';
   String get tempoEsgotado => pt ? 'Tempo esgotado' : "Time's up";

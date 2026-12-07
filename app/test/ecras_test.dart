@@ -19,6 +19,20 @@ Banco bancoDoDisco() {
   }).toList());
 }
 
+/// O banco completo da app (verificadas + importadas), como o ecrã inicial o carrega.
+Banco bancoCompletoDoDisco() {
+  final r = <Pergunta>[];
+  for (final f in ['assets/perguntas.json', 'assets/importadas.json']) {
+    final l = jsonDecode(File(f).readAsStringSync()) as List;
+    r.addAll(l.map((e) {
+      final m = e as Map<String, dynamic>;
+      return Pergunta(m['id'] as String, m['topic'] as String, m['difficulty'] as int, m['correct'] as int,
+          Map<String, dynamic>.from(m['text'] as Map), List<String>.from((m['sources'] ?? const []) as List));
+    }));
+  }
+  return Banco(r);
+}
+
 /// Carrega as letras verdadeiras: sem ela, o teste mede o texto com a letra de teste e os tamanhos não batem certo.
 Future<void> carregarFontes() async {
   const fontes = {
@@ -48,9 +62,17 @@ void main() {
     await t.pumpAndSettle(); // fim da transição do splash para o início
     expect(find.text('Escolhe um tópico'), findsOneWidget);
 
+    // Cartões com ícone por tema e o número de perguntas disponíveis (não o máximo de 10 por jogo).
+    final b = bancoCompletoDoDisco();
+    expect(find.text('${b.perguntas.length} perguntas disponíveis'), findsOneWidget);
+    expect(find.byIcon(Icons.shuffle_rounded), findsOneWidget);
+    expect(find.text('${b.topicos()['Movies']} perguntas disponíveis'), findsWidgets);
+    expect(find.byIcon(Icons.movie_rounded), findsOneWidget);
+
     await t.tap(find.text('EN'));
     await t.pumpAndSettle();
     expect(find.text('Pick a topic'), findsOneWidget);
+    expect(find.text('${b.perguntas.length} questions available'), findsOneWidget);
     expect(find.text('Escolhe um tópico'), findsNothing);
 
     await t.tap(find.text('PT'));
