@@ -47,23 +47,51 @@ class Logotipo extends StatelessWidget {
 }
 
 /// Anel do temporizador (72 px na board): arco dourado que se esgota; vermelho nos últimos segundos.
+/// Urgência nos últimos 3 segundos: a cada segundo o anel dá um impulso (cresce e volta) e ganha um halo
+/// vermelho. A animação é finita (380 ms por segundo), para não prender o ecrã nem os testes.
+const segundosUrgencia = 3;
+
 class AnelTempo extends StatelessWidget {
   const AnelTempo({super.key, required this.restante, required this.total, this.tamanho = 72});
   final int restante;
   final int total;
   final double tamanho;
+  bool get urgente => restante > 0 && restante <= segundosUrgencia;
+
   @override
-  Widget build(BuildContext context) => Semantics(
-        label: '$restante / $total s',
-        child: SizedBox(
-          width: tamanho,
-          height: tamanho,
-          child: CustomPaint(
-            painter: _AnelPainter(restante / total, restante <= 3 ? Cores.errado : Cores.dourado),
-            child: Center(child: Text('$restante', style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 24, color: Cores.texto))),
-          ),
+  Widget build(BuildContext context) {
+    final cor = restante <= segundosUrgencia ? Cores.errado : Cores.dourado;
+    final anel = SizedBox(
+      width: tamanho,
+      height: tamanho,
+      child: CustomPaint(
+        painter: _AnelPainter(restante / total, cor),
+        child: Center(
+          child: Text('$restante',
+              style: TextStyle(fontWeight: FontWeight.w800, fontSize: 24, color: urgente ? Cores.errado : Cores.texto)),
         ),
-      );
+      ),
+    );
+    return Semantics(
+      label: '$restante / $total s',
+      child: !urgente
+          ? anel
+          : TweenAnimationBuilder<double>(
+              key: ValueKey('urgencia_$restante'),
+              tween: Tween<double>(begin: 1.0, end: 0.0),
+              duration: const Duration(milliseconds: 380),
+              curve: Curves.easeOut,
+              builder: (context, v, filho) => Container(
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  boxShadow: [BoxShadow(color: Cores.errado.withValues(alpha: 0.45 * v), blurRadius: 18 * v, spreadRadius: 2 * v)],
+                ),
+                child: Transform.scale(scale: 1 + 0.12 * v, child: filho),
+              ),
+              child: anel,
+            ),
+    );
+  }
 }
 
 class _AnelPainter extends CustomPainter {

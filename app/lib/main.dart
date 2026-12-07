@@ -295,15 +295,7 @@ class _EcraJogoState extends State<EcraJogo> {
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(fontSize: 11, letterSpacing: 1.5, color: Cores.douradoClaro, fontWeight: FontWeight.w700)),
               ),
-              Container(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                decoration: BoxDecoration(
-                  color: Cores.dourado.withValues(alpha: 0.14),
-                  border: Border.all(color: Cores.dourado.withValues(alpha: 0.4)),
-                  borderRadius: BorderRadius.circular(14),
-                ),
-                child: Text('$_pontos ${t.pontos}', style: const TextStyle(color: Cores.douradoClaro, fontSize: 12, fontWeight: FontWeight.w800)),
-              ),
+              PlacaPontos(pontos: _pontos, rotulo: t.pontos),
             ]),
             const SizedBox(height: 6),
             Center(child: AnelTempo(restante: _restante, total: segundosPorPergunta)),
@@ -445,6 +437,48 @@ class _EcraJogoState extends State<EcraJogo> {
       ),
     );
   }
+}
+
+/// Pontuação em destaque no cabeçalho do jogo: número grande em dourado, que sobe de forma animada
+/// quando ganhas pontos e dá um pequeno impulso nesse momento.
+class PlacaPontos extends StatelessWidget {
+  const PlacaPontos({super.key, required this.pontos, required this.rotulo});
+  final int pontos;
+  final String rotulo;
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<int>(
+        // Sem «begin»: começa no valor atual e conta até ao novo total.
+        tween: IntTween(end: pontos),
+        duration: const Duration(milliseconds: 450),
+        builder: (context, n, _) => TweenAnimationBuilder<double>(
+          key: ValueKey('pontos_$pontos'),
+          tween: Tween<double>(begin: pontos == 0 ? 0.0 : 1.0, end: 0.0),
+          duration: const Duration(milliseconds: 450),
+          curve: Curves.easeOut,
+          builder: (context, v, _) => Transform.scale(
+            scale: 1 + 0.12 * v,
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+              decoration: BoxDecoration(
+                color: Cores.dourado.withValues(alpha: 0.16 + 0.14 * v),
+                border: Border.all(color: Cores.dourado.withValues(alpha: 0.55)),
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.baseline,
+                  textBaseline: TextBaseline.alphabetic,
+                  children: [
+                    Text('$n',
+                        key: const Key('pontos_valor'),
+                        style: const TextStyle(color: Cores.douradoClaro, fontSize: 22, fontWeight: FontWeight.w800, height: 1.1)),
+                    const SizedBox(width: 4),
+                    Text(rotulo, style: const TextStyle(color: Cores.douradoClaro, fontSize: 11, fontWeight: FontWeight.w700)),
+                  ]),
+            ),
+          ),
+        ),
+      );
 }
 
 /// Board «7. Result».

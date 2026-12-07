@@ -146,6 +146,32 @@ void testesEstados() {
     }
   });
 
+  testWidgets('cronómetro: impulso de urgência só nos últimos 3 segundos', (t) async {
+    await abrir(t);
+    await t.pump(const Duration(seconds: 6)); // restam 4
+    expect(find.byKey(const ValueKey('urgencia_4')), findsNothing);
+    await t.pump(const Duration(seconds: 1)); // restam 3
+    expect(find.byKey(const ValueKey('urgencia_3')), findsOneWidget);
+    await t.pump(const Duration(milliseconds: 100));
+    final escala = t.widget<Transform>(find.descendant(of: find.byKey(const ValueKey('urgencia_3')), matching: find.byType(Transform)).first);
+    expect(escala.transform.getMaxScaleOnAxis(), greaterThan(1.0));
+    await t.pump(const Duration(seconds: 1)); // restam 2
+    expect(find.byKey(const ValueKey('urgencia_2')), findsOneWidget);
+    await t.pump(const Duration(seconds: 3));
+    await t.pumpAndSettle();
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('pontuação em destaque: sobe até ao total depois de uma certa', (t) async {
+    await abrir(t);
+    expect(t.widget<Text>(find.byKey(const Key('pontos_valor'))).data, '0');
+    await t.tap(find.byKey(const Key('opcao_2')));
+    await t.pumpAndSettle();
+    final n = int.parse(t.widget<Text>(find.byKey(const Key('pontos_valor'))).data!);
+    expect(n, greaterThanOrEqualTo(100));
+    await t.pumpWidget(const SizedBox());
+  });
+
   testWidgets('a mudança de estado dura 200 ms', (t) async {
     await abrir(t);
     await t.tap(find.byKey(const Key('opcao_0')));
