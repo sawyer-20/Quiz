@@ -84,6 +84,7 @@ class AnelTempo extends StatelessWidget {
               builder: (context, v, filho) => Container(
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
+                  color: Cores.fundo, // o halo fica só por fora do anel
                   boxShadow: [BoxShadow(color: Cores.errado.withValues(alpha: 0.45 * v), blurRadius: 18 * v, spreadRadius: 2 * v)],
                 ),
                 child: Transform.scale(scale: 1 + 0.12 * v, child: filho),
