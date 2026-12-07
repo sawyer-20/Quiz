@@ -29,19 +29,20 @@ android {
         versionName = flutter.versionName
     }
 
-    // Assinatura estável do teste fechado: o CI recebe a chave pelos segredos do GitHub
-    // (QUIZLUX_KEYSTORE_B64 descodificado para app/quizlux.jks e QUIZLUX_KEYSTORE_PASSWORD).
-    // Sem eles, assina com a chave de debug, que muda em cada execução do CI: o APK novo
-    // não instala por cima do anterior e a conta anónima perde-se ao desinstalar.
-    val chave = file("quizlux.jks")
-    val senha = System.getenv("QUIZLUX_KEYSTORE_PASSWORD")
+    // Assinatura estável do teste fechado (decisão do Andre, 7/12/2026): a chave de teste fica no
+    // repositório privado (app/quizlux-teste.jks + assinatura-teste.properties), para que cada APK do CI
+    // instale por cima do anterior sem perder a conta anónima. Antes da Play Store: chave nova, fora daqui.
+    val propsAssinatura = java.util.Properties().apply {
+        val f = file("assinatura-teste.properties")
+        if (f.exists()) f.inputStream().use { load(it) }
+    }
     signingConfigs {
-        if (chave.exists() && !senha.isNullOrEmpty()) {
+        if (propsAssinatura.getProperty("storeFile") != null) {
             create("quizlux") {
-                storeFile = chave
-                storePassword = senha
-                keyAlias = "quizlux"
-                keyPassword = senha
+                storeFile = file(propsAssinatura.getProperty("storeFile"))
+                storePassword = propsAssinatura.getProperty("storePassword")
+                keyAlias = propsAssinatura.getProperty("keyAlias")
+                keyPassword = propsAssinatura.getProperty("keyPassword")
             }
         }
     }

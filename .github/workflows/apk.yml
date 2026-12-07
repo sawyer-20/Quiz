@@ -23,14 +23,7 @@ jobs:
       - run: flutter --version
       - run: flutter pub get
       - run: flutter test
-      - name: Chave de assinatura (se houver segredos)
-        env:
-          QUIZLUX_KEYSTORE_B64: ${{ secrets.QUIZLUX_KEYSTORE_B64 }}
-        run: |
-          if [ -n "$QUIZLUX_KEYSTORE_B64" ]; then echo "$QUIZLUX_KEYSTORE_B64" | base64 -d > android/app/quizlux.jks; fi
       - run: flutter build apk --release
-        env:
-          QUIZLUX_KEYSTORE_PASSWORD: ${{ secrets.QUIZLUX_KEYSTORE_PASSWORD }}
       - uses: actions/upload-artifact@v4
         with:
           name: quizlux-apk
