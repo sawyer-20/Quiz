@@ -172,6 +172,48 @@ void testesEstados() {
     await t.pumpWidget(const SizedBox());
   });
 
+  testWidgets('fonte fora do jogo; atribuição Open Trivia DB no ecrã Porquê', (t) async {
+    final p = Pergunta('Q-otdb', 'Science', 1, 0, {
+      'pt-PT': {'q': 'O que é H2O?', 'o': ['Água', 'Ar', 'Sal', 'Ferro'], 'e': ''},
+      'en-US': {'q': 'What is H2O?', 'o': ['Water', 'Air', 'Salt', 'Iron'], 'e': ''},
+    }, ['https://opentdb.com/']);
+    await t.pumpWidget(MaterialApp(theme: temaQuizlux(), home: EcraJogo(perguntas: [p], lingua: 'pt-PT', banco: Banco([p]), topico: null)));
+    await t.tap(find.byKey(const Key('opcao_0')));
+    await t.pumpAndSettle();
+    expect(find.textContaining('Fontes'), findsNothing);
+    expect(find.textContaining('opentdb.com'), findsNothing);
+    await t.tap(find.byKey(const Key('porque')));
+    await t.pumpAndSettle();
+    expect(find.byKey(const Key('atribuicao_opentdb')), findsOneWidget);
+    expect(find.textContaining('CC BY-SA 4.0'), findsOneWidget);
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('pergunta verificada: fontes no ecrã Porquê, sem atribuição Open Trivia DB', (t) async {
+    final p = Pergunta('Q-v', 'Science', 1, 2, {
+      'pt-PT': {'q': 'Pergunta?', 'o': ['Um', 'Dois', 'Três', 'Quatro'], 'e': 'Explicação.'},
+      'en-US': {'q': 'Question?', 'o': ['One', 'Two', 'Three', 'Four'], 'e': 'Explanation.'},
+    }, ['https://www.nasa.gov/x']);
+    await t.pumpWidget(MaterialApp(theme: temaQuizlux(), home: EcraJogo(perguntas: [p], lingua: 'pt-PT', banco: Banco([p]), topico: null)));
+    await t.tap(find.byKey(const Key('opcao_2')));
+    await t.pumpAndSettle();
+    expect(find.textContaining('nasa.gov'), findsNothing);
+    await t.tap(find.byKey(const Key('porque')));
+    await t.pumpAndSettle();
+    expect(find.text('Fontes: nasa.gov'), findsOneWidget);
+    expect(find.byKey(const Key('atribuicao_opentdb')), findsNothing);
+    await t.pumpWidget(const SizedBox());
+  });
+
+  testWidgets('créditos com a atribuição do Open Trivia DB nos dois idiomas', (t) async {
+    for (final l in ['pt-PT', 'en-US']) {
+      await t.pumpWidget(MaterialApp(theme: temaQuizlux(), home: EcraCreditos(lingua: l)));
+      expect(find.textContaining('Open Trivia DB (opentdb.com)'), findsOneWidget);
+      expect(find.textContaining('CC BY-SA 4.0'), findsOneWidget);
+    }
+    await t.pumpWidget(const SizedBox());
+  });
+
   testWidgets('a mudança de estado dura 200 ms', (t) async {
     await abrir(t);
     await t.tap(find.byKey(const Key('opcao_0')));

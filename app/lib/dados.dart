@@ -25,6 +25,9 @@ class Pergunta {
     }
     return r;
   }
+
+  /// Pergunta importada do Open Trivia DB (CC BY-SA 4.0): exige atribuição no ecrã «Porquê» e nos créditos.
+  bool get doOpenTdb => fontes.any((u) => (Uri.tryParse(u)?.host ?? '').endsWith('opentdb.com'));
 }
 
 class Banco {
