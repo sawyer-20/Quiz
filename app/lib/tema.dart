@@ -55,3 +55,26 @@ ThemeData temaQuizlux() => ThemeData(
       ),
       appBarTheme: const AppBarTheme(backgroundColor: Cores.fundo, foregroundColor: Cores.texto, elevation: 0),
     );
+
+/// Ícone e cor de cada tema (cartões do ecrã inicial). Cores escolhidas para se lerem sobre a superfície #152747
+/// sem competir com o dourado da marca, que fica para o «Misto».
+class VisualTema {
+  const VisualTema(this.icone, this.cor);
+  final IconData icone;
+  final Color cor;
+
+  static const misto = VisualTema(Icons.shuffle_rounded, Cores.dourado);
+  static const _porTema = {
+    'General Knowledge': VisualTema(Icons.lightbulb_rounded, Color(0xFFE5CD8F)),
+    'Geography': VisualTema(Icons.public_rounded, Color(0xFF4CC3B0)),
+    'World History': VisualTema(Icons.account_balance_rounded, Color(0xFFD9925A)),
+    'Science': VisualTema(Icons.science_rounded, Color(0xFF5B9FE8)),
+    'Space': VisualTema(Icons.rocket_launch_rounded, Color(0xFF9B8CF0)),
+    'Movies': VisualTema(Icons.movie_rounded, Color(0xFFE2708F)),
+    'Music': VisualTema(Icons.music_note_rounded, Color(0xFFC98CE6)),
+    'Football': VisualTema(Icons.sports_soccer_rounded, Color(0xFF4CC38A)),
+    'Video Games': VisualTema(Icons.sports_esports_rounded, Color(0xFF5AC8E6)),
+    'Nature & Animals': VisualTema(Icons.pets_rounded, Color(0xFF9BC75A)),
+  };
+  static VisualTema de(String tema) => _porTema[tema] ?? const VisualTema(Icons.quiz_rounded, Cores.azul);
+}

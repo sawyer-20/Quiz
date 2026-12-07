@@ -96,6 +96,12 @@ class EcraInicio extends StatelessWidget {
             Row(children: [
               const Logotipo(tamanho: 20),
               const Spacer(),
+              IconButton(
+                key: const Key('creditos'),
+                tooltip: t.creditos,
+                onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => EcraCreditos(lingua: lingua))),
+                icon: const Icon(Icons.info_outline_rounded, color: Cores.textoSuave),
+              ),
               SegmentedButton<String>(
                 showSelectedIcon: false,
                 style: SegmentedButton.styleFrom(
@@ -116,14 +122,16 @@ class EcraInicio extends StatelessWidget {
             const SizedBox(height: 14),
             _CartaoTopico(
               titulo: t.misto,
-              subtitulo: t.perguntas(banco.perguntas.length < 10 ? banco.perguntas.length : 10),
+              subtitulo: t.disponiveis(banco.perguntas.length),
+              visual: VisualTema.misto,
               destaque: true,
               aoToque: () => _jogar(context, null),
             ),
             for (final n in nomes)
               _CartaoTopico(
                 titulo: t.topico(n),
-                subtitulo: t.perguntas(topicos[n]! < 10 ? topicos[n]! : 10),
+                subtitulo: t.disponiveis(topicos[n]!),
+                visual: VisualTema.de(n),
                 aoToque: () => _jogar(context, n),
               ),
             const SizedBox(height: 14),
@@ -142,8 +150,9 @@ class EcraInicio extends StatelessWidget {
 }
 
 class _CartaoTopico extends StatelessWidget {
-  const _CartaoTopico({required this.titulo, required this.subtitulo, required this.aoToque, this.destaque = false});
+  const _CartaoTopico({required this.titulo, required this.subtitulo, required this.visual, required this.aoToque, this.destaque = false});
   final String titulo;
+  final VisualTema visual;
   final String subtitulo;
   final VoidCallback aoToque;
   final bool destaque;
@@ -161,9 +170,16 @@ class _CartaoTopico extends StatelessWidget {
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
               decoration: BoxDecoration(
                 borderRadius: BorderRadius.circular(16),
-                border: Border.all(color: destaque ? Cores.dourado.withValues(alpha: 0.5) : Cores.linha),
+                border: Border.all(color: destaque ? Cores.dourado.withValues(alpha: 0.5) : visual.cor.withValues(alpha: 0.35)),
               ),
               child: Row(children: [
+                Container(
+                  width: 40,
+                  height: 40,
+                  decoration: BoxDecoration(color: visual.cor.withValues(alpha: 0.16), borderRadius: BorderRadius.circular(12)),
+                  child: Icon(visual.icone, color: visual.cor, size: 22),
+                ),
+                const SizedBox(width: 14),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                     Text(titulo, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16)),
@@ -278,7 +294,6 @@ class _EcraJogoState extends State<EcraJogo> {
     final l = widget.lingua;
     final opcoes = _p.opcoes(l);
     final n = widget.perguntas.length;
-    final fontes = _p.nomesFontes();
     return Scaffold(
       body: SafeArea(
         child: Padding(
@@ -295,15 +310,7 @@ class _EcraJogoState extends State<EcraJogo> {
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(fontSize: 11, letterSpacing: 1.5, color: Cores.douradoClaro, fontWeight: FontWeight.w700)),
               ),
-              Container(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-                decoration: BoxDecoration(
-                  color: Cores.dourado.withValues(alpha: 0.14),
-                  border: Border.all(color: Cores.dourado.withValues(alpha: 0.4)),
-                  borderRadius: BorderRadius.circular(14),
-                ),
-                child: Text('$_pontos ${t.pontos}', style: const TextStyle(color: Cores.douradoClaro, fontSize: 12, fontWeight: FontWeight.w800)),
-              ),
+              PlacaPontos(pontos: _pontos, rotulo: t.pontos),
             ]),
             const SizedBox(height: 6),
             Center(child: AnelTempo(restante: _restante, total: segundosPorPergunta)),
@@ -345,10 +352,15 @@ class _EcraJogoState extends State<EcraJogo> {
                             child: Text(t.tempoEsgotado, style: const TextStyle(color: Cores.errado, fontWeight: FontWeight.w800, fontSize: 13)),
                           ),
                         if (_p.explicacao(l).isNotEmpty) Text(_p.explicacao(l), style: const TextStyle(fontSize: 13, height: 1.4)),
-                        if (fontes.isNotEmpty) ...[
-                          const SizedBox(height: 8),
-                          Text('${t.fontes}: ${fontes.take(3).join(' · ')}', style: const TextStyle(fontSize: 12, color: Cores.textoSuave, height: 1.4)),
-                        ],
+                        Align(
+                          alignment: Alignment.centerRight,
+                          child: TextButton(
+                            key: const Key('porque'),
+                            onPressed: () => mostrarPorque(context, _p, l),
+                            style: TextButton.styleFrom(foregroundColor: Cores.douradoClaro, minimumSize: const Size(48, 40)),
+                            child: Text(t.porque, style: const TextStyle(fontWeight: FontWeight.w800)),
+                          ),
+                        ),
                       ]),
                     ),
                 ]),
@@ -447,6 +459,128 @@ class _EcraJogoState extends State<EcraJogo> {
   }
 }
 
+/// Pontuação em destaque no cabeçalho do jogo: número grande em dourado, que sobe de forma animada
+/// quando ganhas pontos e dá um pequeno impulso nesse momento.
+class PlacaPontos extends StatelessWidget {
+  const PlacaPontos({super.key, required this.pontos, required this.rotulo});
+  final int pontos;
+  final String rotulo;
+  @override
+  Widget build(BuildContext context) => TweenAnimationBuilder<int>(
+        // Sem «begin»: começa no valor atual e conta até ao novo total.
+        tween: IntTween(end: pontos),
+        duration: const Duration(milliseconds: 450),
+        builder: (context, n, _) => TweenAnimationBuilder<double>(
+          key: ValueKey('pontos_$pontos'),
+          tween: Tween<double>(begin: pontos == 0 ? 0.0 : 1.0, end: 0.0),
+          duration: const Duration(milliseconds: 450),
+          curve: Curves.easeOut,
+          builder: (context, v, _) => Transform.scale(
+            scale: 1 + 0.12 * v,
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 4),
+              decoration: BoxDecoration(
+                color: Cores.dourado.withValues(alpha: 0.16 + 0.14 * v),
+                border: Border.all(color: Cores.dourado.withValues(alpha: 0.55)),
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.baseline,
+                  textBaseline: TextBaseline.alphabetic,
+                  children: [
+                    Text('$n',
+                        key: const Key('pontos_valor'),
+                        style: const TextStyle(color: Cores.douradoClaro, fontSize: 22, fontWeight: FontWeight.w800, height: 1.1)),
+                    const SizedBox(width: 4),
+                    Text(rotulo, style: const TextStyle(color: Cores.douradoClaro, fontSize: 11, fontWeight: FontWeight.w700)),
+                  ]),
+            ),
+          ),
+        ),
+      );
+}
+
+/// Ecrã «Porquê»: resposta certa, explicação, fontes e, nas perguntas do Open Trivia DB,
+/// a atribuição exigida pela CC BY-SA 4.0. Abre-se depois de responder e a partir da revisão.
+Future<void> mostrarPorque(BuildContext context, Pergunta p, String lingua) => showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Cores.superficie,
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
+      builder: (_) => EcraPorque(pergunta: p, lingua: lingua),
+    );
+
+class EcraPorque extends StatelessWidget {
+  const EcraPorque({super.key, required this.pergunta, required this.lingua});
+  final Pergunta pergunta;
+  final String lingua;
+  @override
+  Widget build(BuildContext context) {
+    final t = T(lingua);
+    final p = pergunta;
+    final explicacao = p.explicacao(lingua);
+    final fontes = p.doOpenTdb ? const <String>[] : p.nomesFontes();
+    return SafeArea(
+      child: ConstrainedBox(
+        constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(context).height * 0.85),
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.fromLTRB(20, 18, 20, 12),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, mainAxisSize: MainAxisSize.min, children: [
+            Text(t.porque.toUpperCase(),
+                style: const TextStyle(fontSize: 11, letterSpacing: 1.5, color: Cores.dourado, fontWeight: FontWeight.w700)),
+            const SizedBox(height: 10),
+            Text(p.enunciado(lingua), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, height: 1.3)),
+            const SizedBox(height: 10),
+            Text('${t.respostaCerta}: ${p.opcoes(lingua)[p.certa]}',
+                style: const TextStyle(color: Cores.certo, fontWeight: FontWeight.w800, fontSize: 14)),
+            const SizedBox(height: 10),
+            Text(explicacao.isNotEmpty ? explicacao : t.semExplicacao,
+                style: TextStyle(fontSize: 14, height: 1.45, color: explicacao.isNotEmpty ? Cores.texto : Cores.textoSuave)),
+            if (fontes.isNotEmpty) ...[
+              const SizedBox(height: 10),
+              Text('${t.fontes}: ${fontes.take(3).join(' · ')}', style: const TextStyle(fontSize: 12, color: Cores.textoSuave, height: 1.4)),
+            ],
+            if (p.doOpenTdb) ...[
+              const SizedBox(height: 12),
+              Text(t.atribuicaoOpenTdb,
+                  key: const Key('atribuicao_opentdb'), style: const TextStyle(fontSize: 12, color: Cores.textoSuave, height: 1.4)),
+            ],
+            const SizedBox(height: 14),
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(),
+              style: TextButton.styleFrom(foregroundColor: Cores.textoSuave, minimumSize: const Size.fromHeight(48)),
+              child: Text(t.fechar, style: const TextStyle(fontWeight: FontWeight.w800)),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+/// Créditos: origem e licença das perguntas (atribuição do Open Trivia DB, CC BY-SA 4.0).
+class EcraCreditos extends StatelessWidget {
+  const EcraCreditos({super.key, required this.lingua});
+  final String lingua;
+  @override
+  Widget build(BuildContext context) {
+    final t = T(lingua);
+    return Scaffold(
+      appBar: AppBar(title: Text(t.creditos)),
+      body: SafeArea(
+        child: ListView(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
+          children: [
+            for (final par in t.textoCreditos)
+              Padding(padding: const EdgeInsets.only(bottom: 14), child: Text(par, style: const TextStyle(fontSize: 14, height: 1.5))),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 /// Board «7. Result».
 class EcraResultado extends StatelessWidget {
   const EcraResultado({super.key, required this.perguntas, required this.respostas, required this.lingua, required this.banco, required this.topico});
@@ -488,23 +622,7 @@ class EcraResultado extends StatelessWidget {
             Text(t.revisao.toUpperCase(), style: const TextStyle(fontSize: 11, letterSpacing: 1.5, color: Cores.textoSuave, fontWeight: FontWeight.w700)),
             const SizedBox(height: 8),
             for (var k = 0; k < perguntas.length; k++)
-              Container(
-                margin: const EdgeInsets.only(bottom: 8),
-                padding: const EdgeInsets.all(12),
-                decoration: BoxDecoration(color: Cores.superficie, borderRadius: BorderRadius.circular(14)),
-                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Icon(respostas[k].certa ? Icons.check_circle_rounded : Icons.cancel_rounded,
-                      color: respostas[k].certa ? Cores.certo : Cores.errado, size: 20),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(perguntas[k].enunciado(lingua), style: const TextStyle(fontSize: 13, height: 1.3)),
-                      const SizedBox(height: 4),
-                      Text(perguntas[k].opcoes(lingua)[perguntas[k].certa], style: const TextStyle(color: Cores.certo, fontWeight: FontWeight.w700, fontSize: 13)),
-                    ]),
-                  ),
-                ]),
-              ),
+              _LinhaRevisao(pergunta: perguntas[k], certa: respostas[k].certa, lingua: lingua),
             const SizedBox(height: 14),
             FilledButton(
               onPressed: () => Navigator.of(context).pushReplacement(MaterialPageRoute(
@@ -522,6 +640,42 @@ class EcraResultado extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Linha da revisão: tocar abre o ecrã «Porquê» dessa pergunta.
+class _LinhaRevisao extends StatelessWidget {
+  const _LinhaRevisao({required this.pergunta, required this.certa, required this.lingua});
+  final Pergunta pergunta;
+  final bool certa;
+  final String lingua;
+  @override
+  Widget build(BuildContext context) => Padding(
+        padding: const EdgeInsets.only(bottom: 8),
+        child: Material(
+          color: Cores.superficie,
+          borderRadius: BorderRadius.circular(14),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(14),
+            onTap: () => mostrarPorque(context, pergunta, lingua),
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Icon(certa ? Icons.check_circle_rounded : Icons.cancel_rounded, color: certa ? Cores.certo : Cores.errado, size: 20),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(pergunta.enunciado(lingua), style: const TextStyle(fontSize: 13, height: 1.3)),
+                    const SizedBox(height: 4),
+                    Text(pergunta.opcoes(lingua)[pergunta.certa],
+                        style: const TextStyle(color: Cores.certo, fontWeight: FontWeight.w700, fontSize: 13)),
+                  ]),
+                ),
+                const Icon(Icons.chevron_right_rounded, color: Cores.textoSuave, size: 20),
+              ]),
+            ),
+          ),
+        ),
+      );
 }
 
 class _Medida extends StatelessWidget {
