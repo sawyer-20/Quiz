@@ -29,11 +29,33 @@ android {
         versionName = flutter.versionName
     }
 
+    // Assinatura estável do teste fechado (decisão do Andre, 7/12/2026): a chave de teste fica no
+    // repositório privado (app/quizlux-teste.jks + assinatura-teste.properties), para que cada APK do CI
+    // instale por cima do anterior sem perder a conta anónima. Antes da Play Store: chave nova, fora daqui.
+    val propsAssinatura = java.util.Properties().apply {
+        val f = file("assinatura-teste.properties")
+        if (f.exists()) f.inputStream().use { load(it) }
+    }
+    signingConfigs {
+        if (propsAssinatura.getProperty("storeFile") != null) {
+            create("quizlux") {
+                storeFile = file(propsAssinatura.getProperty("storeFile"))
+                storePassword = propsAssinatura.getProperty("storePassword")
+                keyAlias = propsAssinatura.getProperty("keyAlias")
+                keyPassword = propsAssinatura.getProperty("keyPassword")
+            }
+        }
+    }
+
+    // O lint de release rebenta a analisar o firebase_core (NoSuchMethodError dentro do próprio lint,
+    // CI de 7/12/2026). O lint não muda o APK; fica desligado só no build de release.
+    lint {
+        checkReleaseBuilds = false
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("quizlux") ?: signingConfigs.getByName("debug")
         }
     }
 }
