@@ -53,6 +53,12 @@ def main():
         tirar = set(json.loads(rej.read_text(encoding="utf-8")))
     motivos = collections.Counter()
     pacote, vistos, br = [], set(), []
+    # Reclassificação de tema revista à mão (8/12/2026): informática, empresas e produtos tecnológicos
+    # saem de Ciência e de Cultura geral para Tecnologia. Os ids não mudam (os duelos guardam ids).
+    reclass = {}
+    rc = IMP / "reclassificacao.json"
+    if rc.exists():
+        reclass = {x["id"]: x["para"] for x in json.loads(rc.read_text(encoding="utf-8"))["perguntas"]}
 
     # Revisão (2.ª passagem): opções na mesma ordem já baralhada; nunca muda a certa.
     revisao = {}
@@ -61,6 +67,7 @@ def main():
             r = json.loads(linha); revisao[r["id"]] = r
 
     def juntar(q):
+        q["topic"] = reclass.get(q["id"], q["topic"])
         if q["id"] in tirar:
             motivos["auditoria"] += 1; return
         r = revisao.get(q["id"])

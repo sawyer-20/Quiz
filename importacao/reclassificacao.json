@@ -1,0 +1,635 @@
+{
+ "_nota": "Reclassificação de tema (8/12/2026): perguntas de informática, empresas e produtos tecnológicos que estavam em Ciência ou Cultura geral passam ao tema Technology (Tecnologia). Os ids não mudam. Aplicada por scripts/montar_pacote.py.",
+ "perguntas": [
+  {
+   "id": "otdb-2e317be3ef",
+   "de": "General Knowledge",
+   "para": "Technology",
+   "enunciado_en": "Who is a co-founder of music streaming service Spotify?"
+  },
+  {
+   "id": "otdb-4512e5d4b1",
+   "de": "General Knowledge",
+   "para": "Technology",
+   "enunciado_en": "When did the website \"Facebook\" launch?"
+  },
+  {
+   "id": "otdb-66427b362a",
+   "de": "General Knowledge",
+   "para": "Technology",
+   "enunciado_en": "When was the Tamagotchi digital pet released?"
+  },
+  {
+   "id": "otdb-9b686e5569",
+   "de": "General Knowledge",
+   "para": "Technology",
+   "enunciado_en": "What is the name of the very first video uploaded to YouTube?"
+  },
+  {
+   "id": "otdb-e6ded928b6",
+   "de": "General Knowledge",
+   "para": "Technology",
+   "enunciado_en": "Which of these colours is NOT featured in the logo for Google?"
+  },
+  {
+   "id": "otdb-e9184e4c6f",
+   "de": "General Knowledge",
+   "para": "Technology",
+   "enunciado_en": "Where is Apple Inc. headquartered?"
+  },
+  {
+   "id": "otdb-0206cd2822",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the domain name for the country Tuvalu?"
+  },
+  {
+   "id": "otdb-0292636f05",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": ".rs is the top-level domain for what country?"
+  },
+  {
+   "id": "otdb-02e390a941",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What round is a classic AK-47 chambered in?"
+  },
+  {
+   "id": "otdb-0474e998ee",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In what year was the Oculus Rift revealed to the public through a Kickstarter campaign?"
+  },
+  {
+   "id": "otdb-06a2a85548",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the correct term for the metal object in between the CPU and the CPU fan within a computer system?"
+  },
+  {
+   "id": "otdb-0855f46bf6",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What port does HTTP run on?"
+  },
+  {
+   "id": "otdb-0cfbd0f3e7",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Originally used in PCM adapters, what frequency is the standard for sampling audio in the Compact Disc Digital Audio format?"
+  },
+  {
+   "id": "otdb-0f52947458",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which SQL keyword is used to fetch data from a database?"
+  },
+  {
+   "id": "otdb-0f9d9640dd",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which of these people was NOT a co-founder of Apple Inc.?"
+  },
+  {
+   "id": "otdb-0fe9b3e1ac",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Who patented a steam engine that produced continuous rotary motion?"
+  },
+  {
+   "id": "otdb-13d4642e7b",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Computer manufacturer Compaq was acquired for $25 billion dollars in 2002 by which company?"
+  },
+  {
+   "id": "otdb-144fd67533",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does AD stand for in relation to Windows Operating Systems?"
+  },
+  {
+   "id": "otdb-1598156d1e",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "On what day was the file hosting service Google Drive launched?"
+  },
+  {
+   "id": "otdb-16a94911cf",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "How many bits are commonly in a single byte?"
+  },
+  {
+   "id": "otdb-1859d73a24",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does GPS stand for?"
+  },
+  {
+   "id": "otdb-194d01d1f5",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does the \"MP\" stand for in MP3?"
+  },
+  {
+   "id": "otdb-1e0f3c52cd",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What year was Apple Inc. founded?"
+  },
+  {
+   "id": "otdb-1e2e5e7b65",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In the server hosting industry, what does IaaS stand for?"
+  },
+  {
+   "id": "otdb-2a5faf6ad2",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Apple's Voice Assistant, Siri, debuted on which iPhone?"
+  },
+  {
+   "id": "otdb-2acd9dec82",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "On Twitter, what was the original character limit for a Tweet?"
+  },
+  {
+   "id": "otdb-36e094e97f",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "When was the compact disc player first released?"
+  },
+  {
+   "id": "otdb-376696a7ad",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "When did the CD begin to appear on the consumer market?"
+  },
+  {
+   "id": "otdb-3bb7c326ab",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does the term GPU stand for?"
+  },
+  {
+   "id": "otdb-3f5d037301",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In CSS, which of these values CANNOT be used with the \"position\" property?"
+  },
+  {
+   "id": "otdb-4001ce96b7",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Whistler was the codename of which Microsoft operating system?"
+  },
+  {
+   "id": "otdb-41454b0af0",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the name given to layer 4 of the Open Systems Interconnection (OSI) model?"
+  },
+  {
+   "id": "otdb-419423cac2",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "All of the following programs are classified as raster graphics editors EXCEPT:"
+  },
+  {
+   "id": "otdb-4983313f88",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In the programming language \"Python\", which of these statements would display the string \"Hello World\" correctly?"
+  },
+  {
+   "id": "otdb-52bfe5fecd",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What company owns Outlook?"
+  },
+  {
+   "id": "otdb-554c02e7ba",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which of these programming languages is a low-level language?"
+  },
+  {
+   "id": "otdb-5ba06cb8de",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "How long is an IPv6 address?"
+  },
+  {
+   "id": "otdb-5d5a90b9b6",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which virtual assistant is developed by Amazon?"
+  },
+  {
+   "id": "otdb-63869f1dd4",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "When was the iPhone released?"
+  },
+  {
+   "id": "otdb-682b79c9ca",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What was the original name of the search engine \"Google\"?"
+  },
+  {
+   "id": "otdb-6872dc3b29",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the numbering system with a radix of 16 more commonly called?"
+  },
+  {
+   "id": "otdb-699efe7b68",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "When Gmail first launched, how much storage did it provide for your email?"
+  },
+  {
+   "id": "otdb-6cdd19b119",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In \"Hexadecimal\", what color would be displayed from the color code? \"#00FF00\"?"
+  },
+  {
+   "id": "otdb-718d5d56f2",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Approximately how many Apple I personal computers were created?"
+  },
+  {
+   "id": "otdb-7ccfc7be97",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which one of these is not an official development name for an Ubuntu release?"
+  },
+  {
+   "id": "otdb-7f9c2e11a4",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Linus Torvalds created which of these?"
+  },
+  {
+   "id": "otdb-87b2f96378",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which of these was the name of a bug found in April 2014 in the publicly available OpenSSL cryptography library?"
+  },
+  {
+   "id": "otdb-8ad23702b4",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does the International System of Quantities call 1024 bytes?"
+  },
+  {
+   "id": "otdb-8b9fafeac7",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which internet company began life as an online bookstore called 'Cadabra'?"
+  },
+  {
+   "id": "otdb-8dd94267bd",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which computer hardware device provides an interface for all other connected devices to communicate?"
+  },
+  {
+   "id": "otdb-90e26992da",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "The name of technology company HP stands for what?"
+  },
+  {
+   "id": "otdb-9200d67c14",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does \"LCD\" stand for?"
+  },
+  {
+   "id": "otdb-929131bb6e",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which company designed the \"Betamax\" video cassette format?"
+  },
+  {
+   "id": "otdb-941ce2af19",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "How many bytes are in a single kibibyte?"
+  },
+  {
+   "id": "otdb-97fd33ec2c",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which of these is not a key value of Agile software development?"
+  },
+  {
+   "id": "otdb-9826119227",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In the programming language Java, which of these keywords would you put on a variable to make sure it doesn't get modified?"
+  },
+  {
+   "id": "otdb-9900db0fb4",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does SSD stand for in the context of computer storage?"
+  },
+  {
+   "id": "otdb-a108bc0326",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does the computer software acronym JVM stand for?"
+  },
+  {
+   "id": "otdb-a2b212ef98",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does GHz stand for?"
+  },
+  {
+   "id": "otdb-a67a7a076a",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which data structure does FILO apply to?"
+  },
+  {
+   "id": "otdb-a752136e8a",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In web design, what does CSS stand for?"
+  },
+  {
+   "id": "otdb-a75608fb3e",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which company was established on April 1, 1976, by Steve Jobs, Steve Wozniak and Ronald Wayne?"
+  },
+  {
+   "id": "otdb-abcec412d4",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In computing, how many bits are in a nibble?"
+  },
+  {
+   "id": "otdb-ad7a630a4f",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which programming language was released by Sun Microsystems in 1995?"
+  },
+  {
+   "id": "otdb-b22c6747b3",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "The internet domain .fm is the country-code top-level domain for which Pacific Ocean island nation?"
+  },
+  {
+   "id": "otdb-b257e179b0",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What was the first Android version specifically optimized for tablets?"
+  },
+  {
+   "id": "otdb-b381da8fc9",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the maximum value of a 32-bit signed binary integer?"
+  },
+  {
+   "id": "otdb-b3d34909c7",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What was the name given to Android 4.3?"
+  },
+  {
+   "id": "otdb-b3e4d46c66",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What was the name of the image that features as the default background wallpaper for Windows XP?"
+  },
+  {
+   "id": "otdb-b484ae4034",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In computing, what does LAN stand for?"
+  },
+  {
+   "id": "otdb-b688a1f7c3",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "The Windows OS was developed by which company?"
+  },
+  {
+   "id": "otdb-ba1bcb6f15",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "How fast is USB 3.1 Gen 2 theoretically?"
+  },
+  {
+   "id": "otdb-bb1af5660a",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Dutch computer scientist Mark Overmars is known for creating which game development engine?"
+  },
+  {
+   "id": "otdb-be89b986d3",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does the 'S' in the RSA encryption algorithm stand for?"
+  },
+  {
+   "id": "otdb-bf20132216",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Who co-founded Palantir?"
+  },
+  {
+   "id": "otdb-c2f5dee068",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "The teapot often seen in many 3D modeling applications is called what?"
+  },
+  {
+   "id": "otdb-c5c1748693",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the commonly used keyboard shortcut for the 'Copy' function on Windows OS?"
+  },
+  {
+   "id": "otdb-c6ec38bb48",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What technology is named after a tenth-century ruler of Denmark and Norway?"
+  },
+  {
+   "id": "otdb-c70bf9a4b6",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Unix time is defined as the number of seconds that have elapsed since when?"
+  },
+  {
+   "id": "otdb-c7669f4787",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What five-letter word is the motto of the computer company IBM?"
+  },
+  {
+   "id": "otdb-cd50869c7e",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Laser and inkjet printers are both examples of what type of printer?"
+  },
+  {
+   "id": "otdb-ce6d43f418",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Lenovo acquired IBM's personal computer division, including the ThinkPad line of laptops and tablets, in what year?"
+  },
+  {
+   "id": "otdb-cef470f2f4",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the name of the default theme that is installed with Windows XP?"
+  },
+  {
+   "id": "otdb-d52c96005c",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In computing, what does MIDI stand for?"
+  },
+  {
+   "id": "otdb-d6687c3df2",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the name of Layer 7 of the OSI model?"
+  },
+  {
+   "id": "otdb-dbeae7d7fb",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which of the following collision avoidance systems helps airplanes avoid colliding with each other?"
+  },
+  {
+   "id": "otdb-dfb7e504ac",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "How many kilobytes are in one gigabyte (in decimal)?"
+  },
+  {
+   "id": "otdb-e0762bd2e6",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "When was WhatsApp founded?"
+  },
+  {
+   "id": "otdb-e0f46190a1",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "On which computer hardware device is the BIOS chip located?"
+  },
+  {
+   "id": "otdb-e14bf91ff6",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does the term USB stand for?"
+  },
+  {
+   "id": "otdb-e499f6e360",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Released in 2001, the first edition of Apple's Mac OS X operating system (version 10.0) was given what animal code name?"
+  },
+  {
+   "id": "otdb-e59f97b89e",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What language does Node.js use?"
+  },
+  {
+   "id": "otdb-e90a01e9b6",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What does RAID stand for?"
+  },
+  {
+   "id": "otdb-e9b895682e",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": ".at is the top-level domain for what country?"
+  },
+  {
+   "id": "otdb-efe002f256",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What did the name of the Tor Anonymity Network originally stand for?"
+  },
+  {
+   "id": "otdb-f6889710a8",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which of the following cellular device companies is NOT headquartered in Asia?"
+  },
+  {
+   "id": "otdb-f73b4ef9cb",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which company developed the Hololens?"
+  },
+  {
+   "id": "otdb-f74adfedb8",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In computing terms, typically what does CLI stand for?"
+  },
+  {
+   "id": "otdb-f83e6aec24",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "When was the website Reddit founded?"
+  },
+  {
+   "id": "otdb-fa1d019e90",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "HTML is what type of language?"
+  },
+  {
+   "id": "otdb-fa9e6ea4de",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "How many values can a single byte represent?"
+  },
+  {
+   "id": "otdb-fc401f3974",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What is the code name for the mobile operating system Android 7.0?"
+  },
+  {
+   "id": "otdb-fc9c482c77",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "What year was the first Apple iPod introduced?"
+  },
+  {
+   "id": "otdb-fe4a50c8bd",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "Which programming language shares its name with an island in Indonesia?"
+  },
+  {
+   "id": "otdb-ff4cd2c545",
+   "de": "Science",
+   "para": "Technology",
+   "enunciado_en": "In HTML, which non-standard tag was used to make elements scroll across the viewport?"
+  }
+ ]
+}

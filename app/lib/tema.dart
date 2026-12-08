@@ -69,6 +69,7 @@ class VisualTema {
     'Geography': VisualTema(Icons.public_rounded, Color(0xFF4CC3B0)),
     'World History': VisualTema(Icons.account_balance_rounded, Color(0xFFD9925A)),
     'Science': VisualTema(Icons.science_rounded, Color(0xFF5B9FE8)),
+    'Technology': VisualTema(Icons.memory_rounded, Color(0xFF7FA7C9)),
     'Space': VisualTema(Icons.rocket_launch_rounded, Color(0xFF9B8CF0)),
     'Movies': VisualTema(Icons.movie_rounded, Color(0xFFE2708F)),
     'Music': VisualTema(Icons.music_note_rounded, Color(0xFFC98CE6)),

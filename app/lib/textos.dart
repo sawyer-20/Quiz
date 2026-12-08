@@ -74,6 +74,7 @@ class T {
       'Geography': 'Geografia',
       'World History': 'História',
       'Science': 'Ciência',
+      'Technology': 'Tecnologia',
       'Space': 'Espaço',
       'Movies': 'Cinema',
       'Music': 'Música',

@@ -26,6 +26,7 @@ público com anúncios: parecer jurídico sobre o ShareAlike (plano, secção 4)
 | `opentdb/lotes/entrada-NN.jsonl`, `saida-NN.jsonl` | Triagem e tradução (1.ª passagem) |
 | `wikidata/geradas.json` | Saída do gerador Wikidata |
 | `revisao/entrada-*.jsonl`, `saida-*.jsonl` | Revisão (2.ª passagem e 3.º ciclo de Ciência) |
+| `reclassificacao.json` | Tema corrigido à mão (8/12/2026: informática e empresas para Tecnologia) |
 | `auditoria/amostra-*.json`, `resultado-*.json`, `chave-*.json`, `pontuacao-r*.json` | Auditorias cegas |
 | `auditoria/rejeitadas.json` | Perguntas tiradas por qualquer auditoria |
 | `pacote.json` | Pacote final, com licença e origem por pergunta |
