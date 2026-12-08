@@ -18,7 +18,9 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 IMP = RAIZ / "importacao"
 DIF = {"easy": 2, "medium": 3, "hard": 4}
-TETO = {"lua": 110, "grupo": 110, "capital": 120}
+TETO = {"lua": 110, "grupo": 110, "capital": 120,
+        # reforço de desporto (7/12/2026): moldes por ano muito repetitivos ficam com teto
+        "pt-campeao": 35, "f1-campeao": 35, "can-vencedor": 20, "atleta": 70, "futebolista-pais": 70}
 BR = re.compile(r"\b(você|vocês|tela|telas|celular|usuário|usuários|arquivo|arquivos|trem|ônibus|"
                 r"esporte|esportes|goleiro|gol|gols|copa do mundo|fato|fatos|registro|contato|econômic\w*|"
                 r"gênero|gêneros|antônio|câmera|xícara|banheiro|geladeira|sorvete|cardápio|"
@@ -96,13 +98,18 @@ def main():
             b = bruto[d["id"]]
             en = [b["certa"], *b["erradas"]]
             ptq, enq, c = baralhar(d["id"], d["pt"]["o"], en)
-            juntar({"id": d["id"], "topic": d["topic"], "difficulty": DIF[b["dificuldade"]],
+            # Desportos que não o futebol tinham ido para Cultura geral; desde 7/12/2026 têm tema próprio.
+            tema = "Sports" if b["categoria"] == "Sports" and d["topic"] == "General Knowledge" else d["topic"]
+            juntar({"id": d["id"], "topic": tema, "difficulty": DIF[b["dificuldade"]],
                     "correct": c, "sources": ["https://opentdb.com/"],
                     "licenca": "CC BY-SA 4.0", "origem": "Open Trivia DB (https://opentdb.com), traduzida por máquina para pt-PT",
                     "categoria_origem": b["categoria"],
                     "text": {"pt-PT": {"q": d["pt"]["q"], "o": ptq, "e": ""},
                              "en-US": {"q": b["pergunta"], "o": enq, "e": ""}}})
     gerados = json.loads((IMP / "wikidata" / "geradas.json").read_text(encoding="utf-8"))
+    desporto = IMP / "wikidata" / "desporto.json"  # reforço de futebol e desporto (7/12/2026)
+    if desporto.exists():
+        gerados += json.loads(desporto.read_text(encoding="utf-8"))
     por_modelo = collections.defaultdict(list)
     for g in gerados:
         por_modelo[g["modelo"]].append(g)

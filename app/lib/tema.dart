@@ -73,6 +73,7 @@ class VisualTema {
     'Movies': VisualTema(Icons.movie_rounded, Color(0xFFE2708F)),
     'Music': VisualTema(Icons.music_note_rounded, Color(0xFFC98CE6)),
     'Football': VisualTema(Icons.sports_soccer_rounded, Color(0xFF4CC38A)),
+    'Sports': VisualTema(Icons.emoji_events_rounded, Color(0xFFE89B4C)),
     'Video Games': VisualTema(Icons.sports_esports_rounded, Color(0xFF5AC8E6)),
     'Nature & Animals': VisualTema(Icons.pets_rounded, Color(0xFF9BC75A)),
   };

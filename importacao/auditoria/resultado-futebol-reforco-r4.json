@@ -1,0 +1,458 @@
+[
+ {
+  "id": "wd-copaamerica-1991",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ligaeuropa-2010",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ligaeuropa-2009",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ptcampeao-2010",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1958",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-can-2019",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ptcampeao-1953",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1990",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1963",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1985",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-copaamerica-2021",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-can-2023",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-1987",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-can-1990",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ligaeuropa-2023",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-1997",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ptcampeao-1970",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-copaamerica-1979",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-can-1982",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ligaeuropa-2024",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ligaeuropa-2011",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-2011",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ligaeuropa-2018",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ptcampeao-1948",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1974",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-copaamerica-2007",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-2015",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ptcampeao-2002",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1966",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1991",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-can-1963",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-can-1980",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ptcampeao-1997",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1981",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1968",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1962",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ptcampeao-1951",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ligaeuropa-2020",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-1993",
+  "resposta": null,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "nenhuma_certa"
+  ],
+  "nota": "Venceu a Argentina (2-1 ao México); não está nas opções. Wikidata errado."
+ },
+ {
+  "id": "wd-can-1988",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-can-2010",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-1975",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ptcampeao-1995",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [
+   "ambigua",
+   "traducao"
+  ],
+  "nota": "pt-PT diz «campeão nacional» sem nomear Portugal; en-US nomeia."
+ },
+ {
+  "id": "wd-ligaeuropa-2022",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ligaeuropa-2012",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-can-2006",
+  "resposta": 3,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-2024",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-1999",
+  "resposta": 0,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-ligaeuropa-2019",
+  "resposta": 1,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ },
+ {
+  "id": "wd-copaamerica-1995",
+  "resposta": 2,
+  "certeza": "alta",
+  "fonte": null,
+  "problemas": [],
+  "nota": ""
+ }
+]
